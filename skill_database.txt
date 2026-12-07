@@ -57,7 +57,7 @@ Desc: Deals fire damage to all enemies.
 Skill Class: Abilites
 Skill Type: HP Damage
 Formula: a.atk * 2
-Element: Fire/Dark
+Element: Fire
 Variance: 20
 Critical: false
 Scope: All Enemies
@@ -68,7 +68,7 @@ Desc: Deals ice damage to all enemies.
 Skill Class: Abilites
 Skill Type: HP Damage
 Formula: a.atk * 2
-Element: Ice/Dark
+Element: Ice
 Variance: 20
 Critical: false
 Scope: All Enemies
@@ -79,7 +79,7 @@ Desc: Deals thunder damage to all enemies.
 Skill Class: Abilites
 Skill Type: HP Damage
 Formula: a.atk
-Element: Storm/Dark
+Element: Storm
 Variance: 20
 Critical: false
 Scope: All Enemies
@@ -113,12 +113,12 @@ Scope: All Enemies
 Effects and Traits: [["Add State: ", "Confusion", "50%"]]
 ---
 Id 15: Char
-Desc: Send a concentrated ray of flame towards a target. Damage doubles if they're already Burned.
+Desc: Send a concentrated ray of flame towards a target. Damage doubles if they're already \T[State,30]Burned\T[].
 Skill Class: Magic
 Cost: 35MP
 Skill Type: HP Damage
 Formula: b.state?(26) ? (a.mat*4 - b.mdf*2)*2 : a.mat*4 - b.mdf*2
-Element: Fire/Dark
+Element: Fire
 Variance: 15
 Critical: true
 Scope: One Enemy
@@ -153,7 +153,7 @@ Scope: One Enemy
 Effects and Traits: [["Add State: ", "Paralysis", "50%"]]
 ---
 Id 20: Vilebrand Fauchard Attack
-Desc: \}Damages the enemy, ignoring their DEF. Additional multiplier based on amount of current Curses.
+Desc: Damages the enemy, ignoring their DEF. Additional multiplier based on amount of current Curses.
 Skill Class: None
 Skill Type: HP Damage
 Formula: a.atk * 3.5 * a.vilebrand
@@ -162,7 +162,7 @@ Critical: true
 Scope: One Enemy
 ---
 Id 21: Bodyslam
-Desc: Damages enemy and attempt to stun enemy.
+Desc: Damages an enemy and attempts to \T[State,8]Stun\T[].
 Skill Class: Abilites
 Skill Type: HP Damage
 Formula: a.atk * 4 - b.def * 2
@@ -172,16 +172,16 @@ Scope: One Enemy
 Effects and Traits: [["Add State: ", "Stun", "15%"]]
 ---
 Id 22: Scorched Earth
-Desc: \}The march of war dictates there can only be one victor. Damage all foes, draining PR and MP in your wake. Damage increases from AGI.
+Desc: The march of war dictates there can only be one victor. Damage all foes, draining PR and MP in your wake. Damage increases from AGI.
 Skill Class: Abilites
 Cost: 60PR
 Skill Type: HP Damage
 Formula: b.tp -= 10; (a.atk * (2 + a.agi / 100)) - (b.def * 2)
-Element: Fire/Dark
+Element: Fire
 Variance: 10
 Critical: false
 Scope: All Enemies
-Effects and Traits: [["Recover MP: ", "-10%", ""]]
+Effects and Traits: [["Lose MP: ", "-10%", ""]]
 ---
 Id 23: Vampire
 Desc: Absorbs enemy's HP.
@@ -208,7 +208,7 @@ Skill Class: Abilites
 Cost: 45PR
 Skill Type: HP Damage
 Formula: (a.atk * 3 - b.def * 2) * (1 / [b.tgr, 0.01].max)
-Element: Fire/Dark
+Element: Fire
 Variance: 15
 Critical: true
 Scope: One Enemy
@@ -233,7 +233,7 @@ Scope: The User
 Effects and Traits: [["Add State: ", "Bastion Eternal", "100%"]]
 ---
 Id 28: Ifrad est Victoria!
-Desc: \}Our station is our home, we shall guard it with our life! Recover 15% HP and MP, then for 10 turns, your PDR and MDR will increase when attacked.
+Desc: Our station is our home, we shall guard it with our life! Recover 15% HP and MP, then for 10 turns, your PDR and MDR will increase when attacked.
 Skill Class: Abilites
 Cost: 50PR
 Scope: The User
@@ -262,31 +262,31 @@ Scope: All but User
 Effects and Traits: [["Add State: ", "Incubating...", "90%"]]
 ---
 Id 31: Haunt
-Desc: Invade the mind of a target individual, causing them to Hallucinate and panic. Also inflicts some MP damage.
+Desc: Invade the mind of a target individual, causing them to \T[State,46]Hallucinate\T[] and panic. Also inflicts some MP damage.
 Skill Class: Abilites
 Cost: 60MP
 Skill Type: MP Damage
 Formula: 50 + (a.mat / 3)
-Element: Soul/Dark
+Element: Soul
 Variance: 10
 Critical: false
 Scope: One Enemy
 Effects and Traits: [["Add State: ", "Hallucinating", "100%"], ["Add State: ", "Fear", "15%"], ["Add State: ", "Hopeless", "10%"]]
 ---
 Id 32: Possess
-Desc: \}With desperation for a new life, breach the soul of an ally, taking control. Greatly restore the target and grant various boons.
+Desc: With desperation for a new life, breach the soul of an ally, taking control. Greatly restore the target and grant various boons.
 Skill Class: Abilites
 Cost: 50PR
 Scope: One Ally
 Effects and Traits: [["Add State: ", "Possessed", "100%"]]
 ---
 Id 33: Hot Slime
-Desc: Splash heated slime against a target. Good chance to Burn.
+Desc: Splash heated slime against a target. Good chance to \T[State,30]Burn\T[].
 Skill Class: Abilites
 Cost: 10PR
 Skill Type: HP Damage
 Formula: (a.atk * 2) + (a.mat * 2) - (b.mdf * 2)
-Element: Fire/Dark
+Element: Fire
 Variance: 5
 Critical: true
 Scope: One Enemy
@@ -298,7 +298,7 @@ Skill Class: None
 Scope: None
 ---
 Id 35: Hazardous Glow
-Desc: Glow with radiation, damagaing foes MP.
+Desc: Glow with radiation, damaging foes MP.
 Skill Class: Abilites
 Cost: 30PR
 Skill Type: MP Damage
@@ -309,7 +309,7 @@ Scope: All Enemies
 Effects and Traits: [["Add State: ", "Irradiated", "15%"]]
 ---
 Id 36: Nuclear Pulse
-Desc: Low damage but high chance to Irradiate all foes.
+Desc: Low damage but high chance to \T[State,14]Irradiate\T[] all foes.
 Skill Class: Abilites
 Cost: 50PR
 Skill Type: HP Damage
@@ -341,7 +341,7 @@ Scope: One Enemy
 Effects and Traits: [["Add State: ", "Irradiated", "25%"]]
 ---
 Id 39: Sleep
-Desc: May put an enemy to sleep.
+Desc: May put an enemy to \T[State,6]Sleep\T[].
 Skill Class: Magic
 Cost: 5MP
 Scope: One Enemy
@@ -355,7 +355,7 @@ Scope: All Enemies
 Effects and Traits: [["Add State: ", "Fireflies", "75%"]]
 ---
 Id 41: Survival Instinct
-Desc: \}Compare your HP to that of a target. If you have more HP, it strengthens your offence - or if you have less, bolster your defences.
+Desc: Compare your HP to that of a target. If you have more HP, it \T[State,124]strengthens your offence\T[] - or if you have less, \T[State,125]bolster your defences\T[].
 Skill Class: Magic
 Cost: 40MP
 Skill Type: HP Damage
@@ -396,13 +396,22 @@ Cost: 7MP
 Scope: All Enemies
 Effects and Traits: [["Add Debuff: ", "MDF", "5 turns"]]
 ---
+Id 48: Fang of Volition Attack
+Desc: Damages the enemy twice.
+Skill Class: None
+Skill Type: HP Damage
+Formula: a.atk * 4 - b.def * 2
+Variance: 20
+Critical: true
+Scope: One Enemy
+---
 Id 49: Life Drain
 Desc: Drains HP from one enemy.
 Skill Class: Magic
 Cost: 20MP
 Skill Type: HP Drain
 Formula: 200 + a.mat * 4 - b.mdf * 2
-Element: Soul/Dark
+Element: Soul
 Variance: 20
 Critical: false
 Scope: One Enemy
@@ -413,7 +422,7 @@ Skill Class: Magic
 Cost: 10MP
 Skill Type: MP Drain
 Formula: 20 + a.mat - b.mdf * 0.5
-Element: Soul/Dark
+Element: Soul
 Variance: 20
 Critical: false
 Scope: One Enemy
@@ -424,7 +433,7 @@ Skill Class: Magic
 Cost: 5MP
 Skill Type: HP Damage
 Formula: 150 + a.mat * 3 - b.mdf * 2
-Element: Fire/Dark
+Element: Fire
 Variance: 20
 Critical: false
 Scope: One Enemy
@@ -436,7 +445,7 @@ Skill Class: Magic
 Cost: 30MP
 Skill Type: HP Damage
 Formula: 500 + a.mat * 3 - b.mdf * 2
-Element: Fire/Dark
+Element: Fire
 Variance: 20
 Critical: false
 Scope: One Enemy
@@ -448,7 +457,7 @@ Skill Class: Magic
 Cost: 15MP
 Skill Type: HP Damage
 Formula: 150 + a.mat * 2 - b.mdf * 2
-Element: Fire/Dark
+Element: Fire
 Variance: 20
 Critical: false
 Scope: All Enemies
@@ -460,7 +469,7 @@ Skill Class: Magic
 Cost: 55MP
 Skill Type: HP Damage
 Formula: 300 + a.mat * 3 - b.mdf * 2
-Element: Fire/Dark
+Element: Fire
 Variance: 20
 Critical: false
 Scope: All Enemies
@@ -472,7 +481,7 @@ Skill Class: Magic
 Cost: 5MP
 Skill Type: HP Damage
 Formula: 150 + a.mat * 3 - b.mdf * 2
-Element: Ice/Dark
+Element: Ice
 Variance: 20
 Critical: false
 Scope: One Enemy
@@ -484,7 +493,7 @@ Skill Class: Magic
 Cost: 30MP
 Skill Type: HP Damage
 Formula: 500 + a.mat * 3 - b.mdf * 2
-Element: Ice/Dark
+Element: Ice
 Variance: 20
 Critical: false
 Scope: One Enemy
@@ -496,7 +505,7 @@ Skill Class: Magic
 Cost: 15MP
 Skill Type: HP Damage
 Formula: 150 + a.mat * 2 - b.mdf * 2
-Element: Ice/Dark
+Element: Ice
 Variance: 20
 Critical: false
 Scope: All Enemies
@@ -508,7 +517,7 @@ Skill Class: Magic
 Cost: 55MP
 Skill Type: HP Damage
 Formula: 300 + a.mat * 3 - b.mdf * 2
-Element: Ice/Dark
+Element: Ice
 Variance: 20
 Critical: false
 Scope: All Enemies
@@ -520,7 +529,7 @@ Skill Class: Magic
 Cost: 5MP
 Skill Type: HP Damage
 Formula: 150 + a.mat * 3 - b.mdf * 2
-Element: Storm/Dark
+Element: Storm
 Variance: 20
 Critical: false
 Scope: One Enemy
@@ -532,7 +541,7 @@ Skill Class: Magic
 Cost: 30MP
 Skill Type: HP Damage
 Formula: 500 + a.mat * 3 - b.mdf * 2
-Element: Storm/Dark
+Element: Storm
 Variance: 20
 Critical: false
 Scope: One Enemy
@@ -544,7 +553,7 @@ Skill Class: Magic
 Cost: 5MP
 Skill Type: HP Damage
 Formula: 150 + a.mat * 2 - b.mdf * 2
-Element: Storm/Dark
+Element: Storm
 Variance: 20
 Critical: false
 Scope: All Enemies
@@ -556,7 +565,7 @@ Skill Class: Magic
 Cost: 55MP
 Skill Type: HP Damage
 Formula: 300 + a.mat * 3 - b.mdf * 2
-Element: Storm/Dark
+Element: Storm
 Variance: 20
 Critical: false
 Scope: All Enemies
@@ -568,7 +577,7 @@ Skill Class: Magic
 Cost: 5MP
 Skill Type: HP Damage
 Formula: 150 + a.mat * 3 - b.mdf * 2
-Element: Water/Dark
+Element: Water
 Variance: 20
 Critical: false
 Scope: One Enemy
@@ -580,7 +589,7 @@ Skill Class: Magic
 Cost: 30MP
 Skill Type: HP Damage
 Formula: 150 + a.mat * 2 - b.mdf * 2
-Element: Water/Dark
+Element: Water
 Variance: 20
 Critical: false
 Scope: All Enemies
@@ -592,7 +601,7 @@ Skill Class: Magic
 Cost: 5MP
 Skill Type: HP Damage
 Formula: 150 + a.mat * 3 - b.mdf * 2
-Element: Earth/Dark
+Element: Earth
 Variance: 20
 Critical: false
 Scope: One Enemy
@@ -604,7 +613,7 @@ Skill Class: Magic
 Cost: 30MP
 Skill Type: HP Damage
 Formula: 150 + a.mat * 2 - b.mdf * 2
-Element: Earth/Dark
+Element: Earth
 Variance: 20
 Critical: false
 Scope: All Enemies
@@ -616,7 +625,7 @@ Skill Class: Magic
 Cost: 5MP
 Skill Type: HP Damage
 Formula: 150 + a.mat * 3 - b.mdf * 2
-Element: Air/Dark
+Element: Air
 Variance: 20
 Critical: false
 Scope: One Enemy
@@ -628,7 +637,7 @@ Skill Class: Magic
 Cost: 30MP
 Skill Type: HP Damage
 Formula: 150 + a.mat * 2 - b.mdf * 2
-Element: Air/Dark
+Element: Air
 Variance: 20
 Critical: false
 Scope: All Enemies
@@ -640,7 +649,7 @@ Skill Class: Magic
 Cost: 5MP
 Skill Type: HP Damage
 Formula: 150 + a.mat * 3 - b.mdf * 2
-Element: Light/Dark
+Element: Light
 Variance: 20
 Critical: false
 Scope: One Enemy
@@ -652,7 +661,7 @@ Skill Class: Magic
 Cost: 30MP
 Skill Type: HP Damage
 Formula: 150 + a.mat * 2 - b.mdf * 2
-Element: Light/Dark
+Element: Light
 Variance: 20
 Critical: false
 Scope: All Enemies
@@ -664,7 +673,7 @@ Skill Class: Magic
 Cost: 5MP
 Skill Type: HP Damage
 Formula: 150 + a.mat * 3 - b.mdf * 2
-Element: Dark/Dark
+Element: Dark
 Variance: 20
 Critical: false
 Scope: One Enemy
@@ -676,14 +685,14 @@ Skill Class: Magic
 Cost: 30MP
 Skill Type: HP Damage
 Formula: 150 + a.mat * 2 - b.mdf * 2
-Element: Dark/Dark
+Element: Dark
 Variance: 20
 Critical: false
 Scope: All Enemies
 Effects and Traits: [["Add State: ", "Fear", "20%"]]
 ---
 Id 73: Arachnophobia
-Desc: Cause your enemies to fear you.
+Desc: Cause your enemies to \T[State,31]Fear\T[] you.
 Skill Class: Abilites
 Cost: 5PR
 Scope: One Enemy
@@ -708,14 +717,14 @@ Scope: All Allies
 Effects and Traits: [["Add State: ", "Weigh Anchor", "100%"], ["Remove State: ", "Land Ahoy!", "100%"]]
 ---
 Id 76: Land Ahoy!
-Desc: Drop the anchor, get ready to land! Removes Weigh Anchor, instead increasing both defences and CRI.
+Desc: Drop the anchor, get ready to land! Removes \T[State,140]Weigh Anchor\T[], instead increasing both defences and CRI.
 Skill Class: Abilites
 Cost: 10PR
 Scope: All Allies
 Effects and Traits: [["Remove State: ", "Weigh Anchor", "100%"], ["Add State: ", "Land Ahoy!", "100%"]]
 ---
 Id 77: Keelhaul
-Desc: \}Attempt to grapple a target to drag them beneath your mighty vessel. If successful, target takes damage each turn based on your AGI.
+Desc: Attempt to grapple a target to drag them beneath your mighty vessel. If successful, target takes damage each turn based on your AGI.
 Skill Class: Abilites
 Cost: 40PR
 Skill Type: HP Damage
@@ -830,7 +839,7 @@ Skill Type: HP Recover
 Formula: c = a.hp / 2; a.hp = c; c
 Variance: 0
 Critical: false
-Scope: One Ally (Dead)
+Scope: One Dead Ally
 Effects and Traits: [["Remove State: ", "Death", "100%"]]
 ---
 Id 89: Necrotic Tendril
@@ -853,7 +862,7 @@ Scope: The User
 Effects and Traits: [["Add State: ", "Cover", "100%"]]
 ---
 Id 91: Provoke
-Desc: For 5 turns, user taunts enemies, drawing their aggression. Also slightly increases DEF and PR charge rate.
+Desc: For 5 turns, user taunts enemies, drawing their aggression. Also slightly increases DEF and PCR.
 Skill Class: Abilites
 Cost: 15PR
 Scope: The User
@@ -885,7 +894,7 @@ Scope: All Enemies
 Effects and Traits: [["Add State: ", "Dead Harvest", "100%"]]
 ---
 Id 95: Aura Blade
-Desc: Sword Skill. Target is likely to be Silenced. Damage is based off user's ATK and MAT.
+Desc: Sword Skill. Target is likely to be \T[State,4]Silenced\T[]. Damage is based off user's ATK and MAT.
 Skill Class: Abilites
 Cost: 75PR
 Skill Type: HP Damage
@@ -896,7 +905,7 @@ Scope: One Enemy
 Effects and Traits: [["Add State: ", "Silence", "50%"]]
 ---
 Id 96: Drought
-Desc: While Drought is active, the user resists Water attacks and gains increased ATK and MAT.
+Desc: While active, the user resists Water attacks and gains increased ATK and MAT.
 Skill Class: Magic
 Cost: 50MP
 Scope: The User
@@ -921,7 +930,7 @@ Skill Class: Abilites
 Cost: 70PR
 Skill Type: HP Damage
 Formula: a.atk * 5 + a.mat * 5 - b.def - b.mdf
-Element: Light/Dark
+Element: Light
 Variance: 20
 Critical: false
 Scope: All Enemies
@@ -932,7 +941,7 @@ Skill Class: Magic
 Cost: 50MP
 Skill Type: HP Damage
 Formula: a.mat * 3
-Element: Fire/Dark
+Element: Fire
 Variance: 15
 Critical: false
 Scope: All Enemies
@@ -946,16 +955,16 @@ Scope: The User
 Effects and Traits: [["Add State: ", "Flameskin", "100%"]]
 ---
 Id 102: Thermal Leech
-Desc: Absorb the body heat from a target, draining their health and MP.
+Desc: Absorb the body heat from a target, damaging health and draining MP.
 Skill Class: Magic
 Cost: 30PR
 Skill Type: MP Drain
 Formula: (a.mat / 2.5)
-Element: Fire/Dark
+Element: Fire
 Variance: 10
 Critical: false
 Scope: One Enemy
-Effects and Traits: [["Add State: ", "Freezing", "25%"], ["Recover HP: ", "-5%", ""]]
+Effects and Traits: [["Add State: ", "Freezing", "25%"], ["Lose HP: ", "-5%", ""]]
 ---
 Id 103: Thorned Constriction
 Desc: Summon vines to erupt out of the ground and envelope an unfortunate target.
@@ -965,12 +974,12 @@ Scope: One Enemy
 Effects and Traits: [["Add State: ", "Thorned", "100%"]]
 ---
 Id 104: Frost Charge
-Desc: Imbue your body with ice and rush a target, ignoring DEF. Can freeze.
+Desc: Imbue your body with ice and rush a target, ignoring DEF. Can \T[State,26]Freeze\T[].
 Skill Class: Abilites
 Cost: 20MP
 Skill Type: HP Damage
 Formula: 200 + a.atk * 2
-Element: Ice/Dark
+Element: Ice
 Variance: 20
 Critical: true
 Scope: One Enemy
@@ -1011,7 +1020,7 @@ Scope: All Allies
 Effects and Traits: [["Add State: ", "Aura of Earth", "100%"], ["Add Buff: ", "DEF", "3 turns"]]
 ---
 Id 109: Aura of Storms
-Desc: \}A strong wind sparking with electricity swirls around you and your allies, giving their attacks Storm element and a chance to invoke Thunderstorm.
+Desc: A strong wind sparking with electricity swirls around you and your allies, giving their attacks Storm element and a chance to invoke \T[State,57]Thunderstorm\T[].
 Skill Class: Magic
 Cost: 150MP
 Scope: All Allies
@@ -1053,7 +1062,7 @@ Scope: All Allies
 Effects and Traits: [["Add State: ", "Aura of Souls", "100%"], ["Add Buff: ", "MAT", "3 turns"]]
 ---
 Id 115: Bloodletting
-Desc: Cause yourself to Bleed but cure Poison and sometimes Plagued. Also gain 10 PR.
+Desc: Cause yourself to \T[State,32]Bleed\T[] but cure \T[State,2]Poison\T[] and sometimes \T[State,95]Plagued\T[]. Also gain 10 PR.
 Skill Class: Abilites
 Skill Type: HP Damage
 Formula: 200
@@ -1063,7 +1072,7 @@ Scope: The User
 Effects and Traits: [["Add State: ", "Bleeding", "100%"], ["Remove State: ", "Poison", "100%"], ["Remove State: ", "Plagued", "50%"]]
 ---
 Id 116: Bloodied Blow
-Desc: A simple, frenzied attack that deals more damage the lower your health, and even more if you are Bleeding.
+Desc: A simple, frenzied attack that deals more damage the lower your health, and even more if you are \T[State,32]Bleeding\T[].
 Skill Class: Abilites
 Cost: 5PR
 Skill Type: HP Damage
@@ -1114,7 +1123,7 @@ Scope: All Enemies
 Effects and Traits: [["Add State: ", "Sleep", "50%"], ["Add Debuff: ", "MDF", "5 turns"]]
 ---
 Id 122: Cackle
-Desc: Laugh maniacally, evoking Fear into your enemies. Gain 5 PR.
+Desc: Laugh maniacally, evoking \T[State,31]Fear\T[] into your enemies. Gain 5 PR.
 Skill Class: Abilites
 Skill Type: HP Damage
 Formula: 50
@@ -1124,7 +1133,7 @@ Scope: All Enemies
 Effects and Traits: [["Add State: ", "Fear", "50%"]]
 ---
 Id 123: Social Distance
-Desc: \}Separate yourself from the party. While this state is active, you cannot be targeted or affected by your allies' skills and your TGR massively decreases.
+Desc: Separate yourself from the party. While this state is active, you cannot be targeted or affected by your allies' skills and your TGR massively decreases.
 Skill Class: Abilites
 Scope: The User
 Effects and Traits: [["Add State: ", "Socially Distanced", "100%"]]
@@ -1152,7 +1161,7 @@ Scope: Everybody
 Effects and Traits: [["Add State: ", "Burn", "50%"]]
 ---
 Id 126: Incision
-Desc: Attempt a live disection on a target. Relatively low damage but very high chance to Bleed.
+Desc: Attempt a live disection on a target. Relatively low damage but very high chance to \T[State,32]Bleed\T[].
 Skill Class: Abilites
 Cost: 10PR
 Skill Type: HP Damage
@@ -1178,7 +1187,7 @@ Skill Class: Abilites
 Cost: 10MP
 Skill Type: HP Damage
 Formula: (a.atk * 4 - b.def * 2) + a.mat
-Element: Ice/Dark
+Element: Ice
 Variance: 15
 Critical: true
 Scope: One Enemy
@@ -1201,7 +1210,7 @@ Scope: All Allies
 Effects and Traits: [["Add Buff: ", "ATK", "4 turns"]]
 ---
 Id 131: Soothing Rain
-Desc: Fire an arrow into the air that will rain down heals to the whole party.
+Desc: Fire an arrow into the air that will shatter into healing light for the whole party.
 Skill Class: Abilites
 Cost: 15MP
 Skill Type: HP Recover
@@ -1212,7 +1221,7 @@ Scope: All Allies
 Effects and Traits: [["Recover HP: ", "17%", ""]]
 ---
 Id 132: Pin Down
-Desc: \}Hit a target with a precise shot to keep them still. Reduces AGI, EVA, and increases debuff chance. Does not affect incorporeal or fluid creatures.
+Desc: Hit a target with a precise shot to keep them still. Reduces AGI, EVA, and increases debuff chance. Does not affect incorporeal or fluid creatures.
 Skill Class: Abilites
 Cost: 10PR
 Skill Type: HP Damage
@@ -1234,14 +1243,14 @@ Scope: One Ally
 Effects and Traits: [["Add Buff: ", "MHP", "3 turns"], ["Recover HP: ", "10%", ""]]
 ---
 Id 134: Holy Aura
-Desc: Exerts an aura that protects allies from negative ailments.
+Desc: Exerts an aura that protects allies from many negative ailments.
 Skill Class: Magic
 Cost: 20MP
 Scope: All Allies
 Effects and Traits: [["Add State: ", "Holy Aura", "100%"]]
 ---
 Id 135: Purge
-Desc: Cures Poison, Headaches, and Confusion. Also heals a little.
+Desc: Cures \T[State,2]Poison\T[], \T[State,29]Headaches\T[], and \T[State,5]Confusion\T[]. Also heals a little.
 Skill Class: Magic
 Cost: 10MP
 Skill Type: HP Recover
@@ -1263,14 +1272,14 @@ Scope: One Enemy
 Effects and Traits: [["Add Debuff: ", "DEF", "5 turns"]]
 ---
 Id 137: Templar Instinct
-Desc: Enter a state of body and mind only the Templars are taught. Enter Parry Mode for a few turns.
+Desc: Enter a state of body and mind only the Templars are taught. Enter \T[State,18]Parry Stance\T[] for a few turns.
 Skill Class: Abilites
 Cost: 10PR
 Scope: The User
-Effects and Traits: [["Add State: ", "Parry Mode", "100%"]]
+Effects and Traits: [["Add State: ", "Parry Stance", "100%"]]
 ---
 Id 138: Disect
-Desc: \}Delve into a target's wounds, reveling in the sheer bloodshed to drain HP. The lower your health, the greater the damage. Only works if the target is Bleeding.
+Desc: Delve into a target's wounds, reveling in the sheer bloodshed to drain HP. The lower your health, the greater the damage. Only works if the target is \T[State,32]Bleeding\T[].
 Skill Class: Abilites
 Cost: 40PR
 Skill Type: HP Drain
@@ -1307,24 +1316,24 @@ Critical: false
 Scope: One Ally
 ---
 Id 142: Chilling Stab
-Desc: Stab an enemy with a chilled blade. Has a chance to freeze or bleed.
+Desc: Stab an enemy with a chilled blade. Has a chance to \T[State,26]Freeze\T[] or \T[State,32]Bleed\T[].
 Skill Class: Abilites
 Cost: 35MP
 Skill Type: HP Damage
 Formula: (((a.atk + a.mat) * 3) - b.def) + 125
-Element: Ice/Dark
+Element: Ice
 Variance: 25
 Critical: true
 Scope: One Enemy
 Effects and Traits: [["Add State: ", "Freezing", "10%"], ["Add State: ", "Bleeding", "5%"]]
 ---
 Id 143: Fire Throw
-Desc: Throw a glob of flame towards your foes. Hits 2 targets. Chance to burn.
+Desc: Throw a glob of flame towards your foes. Hits 2 targets. Chance to \T[State,30]Burn\T[].
 Skill Class: Magic
 Cost: 20MP
 Skill Type: HP Damage
 Formula: (a.mat * 4 - b.mdf) + 100
-Element: Fire/Dark
+Element: Fire
 Variance: 30
 Critical: true
 Scope: 2 Random Enemies
@@ -1343,7 +1352,7 @@ Skill Class: Magic
 Cost: 45MP
 Skill Type: HP Damage
 Formula: (a.mat * 4 - b.mdf * 2) + 125
-Element: Light/Dark
+Element: Light
 Variance: 25
 Critical: false
 Scope: One Enemy
@@ -1354,61 +1363,61 @@ Skill Class: Magic
 Cost: 35MP
 Skill Type: HP Damage
 Formula: a.atk * 2 + a.mat * 3 - b.mdf * 3 + 50
-Element: Ice/Dark
+Element: Ice
 Variance: 15
 Critical: true
 Scope: One Enemy
 Effects and Traits: [["Add State: ", "Freezing", "20%"], ["User Buff: ", "MAT"]]
 ---
 Id 147: Dark Thrust
-Desc: Imbues your weapon with the power of darkness. Good chance to inflict Fear.
+Desc: Imbues your weapon with the power of darkness. Good chance to inflict \T[State,31]Fear\T[].
 Skill Class: Abilites
 Cost: 30MP
 Skill Type: HP Damage
 Formula: (a.atk * 4 - b.def * 2) + 200
-Element: Dark/Dark
+Element: Dark
 Variance: 20
 Critical: true
 Scope: One Enemy
 Effects and Traits: [["Add State: ", "Fear", "20%"]]
 ---
 Id 148: Black Arrow
-Desc: A unique arrow from a different age that shatters into a shower of sparks. Low chance to paralyze.
+Desc: A unique arrow from a different age that shatters into a shower of sparks. Low chance to \T[State,7]Paralyze\T[].
 Skill Class: Abilites
 Cost: 45MP
 Skill Type: HP Damage
 Formula: (a.mat * 4 - b.mdf * 2) + 100
-Element: Storm/Dark
+Element: Storm
 Variance: 15
 Critical: false
 Scope: 4 Random Enemies
 Effects and Traits: [["Add State: ", "Paralysis", "10%"]]
 ---
 Id 149: Priming Surge
-Desc: Surge magic into an ally's Soul to attempt to accelerate reaching Primed forme.
+Desc: Surge magic into an ally's Soul to attempt to accelerate reaching \T[State,34]Primed forme\T[].
 Skill Class: Magic
 Cost: 100MP
 Skill Type: HP Damage
 Formula: 1000
-Element: Soul/Dark
+Element: Soul
 Variance: 15
 Critical: false
 Scope: One Ally
 ---
 Id 150: PRIME
-Desc: Your ultimate Soul power is unleashed! Enter your PRIMED FORM!
+Desc: Your ultimate Soul power is unleashed! Enter your \T[State,34]PRIMED FORME\T[]!
 Skill Class: Abilites
 Cost: 100PR
 Scope: The User
 Effects and Traits: [["Add State: ", "Primed", "100%"]]
 ---
 Id 151: Desert of Snow
-Desc: Damages all enemies with a good chance to freeze. Also increases your PR by 2 per enemy.
+Desc: Damages all enemies with a good chance to \T[State,26]Freeze\T[]. Also increases your PR by 2 per enemy.
 Skill Class: Magic
 Cost: 50MP
 Skill Type: HP Damage
 Formula: 200 + (a.mat * 4 - b.mdf * 2)
-Element: Ice/Dark
+Element: Ice
 Variance: 15
 Critical: false
 Scope: All Enemies
@@ -1422,7 +1431,7 @@ Scope: All Allies
 Effects and Traits: [["Add State: ", "Dark Shroud", "100%"], ["Recover HP: ", "15%", ""]]
 ---
 Id 153: Leadership
-Desc: \}Only a true leader can utilise their team to their full strength. Raises the ATK, DEF, HIT, and CNT of all allies.
+Desc: Only a true leader can utilise their team to their full strength. Raises the ATK, DEF, HIT, and CNT of all allies.
 Skill Class: Abilites
 Cost: 30PR
 Scope: All Allies
@@ -1432,7 +1441,7 @@ Id 154: Soul Bond
 Desc: Recharge an ally's soul to get them back in the fight. 25% chance to revive.
 Skill Class: Magic
 Cost: 60MP
-Scope: One Ally (Dead)
+Scope: One Dead Ally
 Effects and Traits: [["Remove State: ", "Death", "100%"], ["Recover HP: ", "25%", ""]]
 ---
 Id 155: Ice Wall
@@ -1443,12 +1452,12 @@ Scope: The User
 Effects and Traits: [["Add State: ", "Ice Wall", "100%"]]
 ---
 Id 156: Corruption
-Desc: High chance to turn the target Savage.
+Desc: High chance to turn the target \T[State,33]Savage\T[].
 Skill Class: Magic
 Cost: 50MP
 Skill Type: HP Damage
 Formula: a.mat
-Element: Dark/Dark
+Element: Dark
 Variance: 10
 Critical: false
 Scope: One Enemy
@@ -1467,12 +1476,12 @@ Scope: All Enemies
 Effects and Traits: [["Add State: ", "Blind", "15%"]]
 ---
 Id 158: Whirlwind Strike
-Desc: Strike your opponent while imbued with the mighty force of the wind. High chance to knock over.
+Desc: Strike your opponent while imbued with the mighty force of the wind. High chance to \T[State,27]Knock Over\T[].
 Skill Class: Abilites
 Cost: 45MP
 Skill Type: HP Damage
 Formula: (a.atk * 5 - b.def * 2) + 200
-Element: Air/Dark
+Element: Air
 Variance: 15
 Critical: true
 Scope: One Enemy
@@ -1495,7 +1504,7 @@ Skill Class: Abilites
 Cost: 65MP
 Skill Type: HP Drain
 Formula: (a.atk * 4 - b.mdf * 2) + 100
-Element: Dark/Dark
+Element: Dark
 Variance: 10
 Critical: true
 Scope: One Enemy
@@ -1516,37 +1525,37 @@ Skill Class: Magic
 Cost: 60MP
 Skill Type: HP Damage
 Formula: (a.mat * 4 - b.mdf * 2) + 100
-Element: Light/Dark
+Element: Light
 Variance: 15
 Critical: false
 Scope: All Enemies
 ---
 Id 163: Sub-Zero (Hostiles)
-Desc: Make the air around extremely cold for a time. High chance to freeze opponents.
+Desc: Make the air around extremely cold for a time. High chance to \T[State,26]Freeze\T[] opponents.
 Skill Class: Magic
 Cost: 55MP
 Skill Type: HP Damage
 Formula: (a.mat * 3 - b.mdf)
-Element: Ice/Dark
+Element: Ice
 Variance: 25
 Critical: false
 Scope: All Enemies
 Effects and Traits: [["Add State: ", "Freezing", "80%"]]
 ---
 Id 164: Sub-Zero (Allies)
-Desc: Make the air around extremely cold for a time. Soothes all burns, also gives an Ice Wall effect and 5 PR.
+Desc: Make the air around extremely cold for a time. Soothes all burns, also gives an \T[State,37]Ice Wall\T[] effect and 5 PR.
 Skill Class: Magic
 Cost: 50MP
 Scope: All Allies
 Effects and Traits: [["Remove State: ", "Burn", "100%"], ["Add State: ", "Ice Wall", "100%"], ["Gain PR: ", "500%"]]
 ---
 Id 165: Petrifying Pulse
-Desc: Surge dark energy into the surroundings; high chance of inflicting fear to targets. Gives 10 PR.
+Desc: Surge dark energy into the surroundings; high chance of inflicting \T[State,31]Fear\T[] to targets. Gives 10 PR.
 Skill Class: Abilites
 Cost: 80MP
 Skill Type: HP Damage
 Formula: a.mat * 3
-Element: Dark/Dark
+Element: Dark
 Variance: 25
 Critical: false
 Scope: All Enemies
@@ -1557,10 +1566,10 @@ Desc: Clears all foes of any buffs (including States) and throws off their guard
 Skill Class: Magic
 Cost: 55MP
 Scope: All Enemies
-Effects and Traits: [["Remove Buff: ", "MHP"], ["Remove Buff: ", "MMP"], ["Remove Buff: ", "ATK"], ["Remove Buff: ", "DEF"], ["Remove Buff: ", "MAT"], ["Remove Buff: ", "MDF"], ["Remove Buff: ", "AGI"], ["Remove Buff: ", "LUK"], ["Remove State: ", "Magic Reflect", "100%"], ["Remove State: ", "Aura of Earth", "100%"], ["Remove State: ", "Parry Mode", "100%"], ["Remove State: ", "Aura of Storms", "100%"], ["Remove State: ", "Aura of Darkness", "100%"], ["Remove State: ", "Aura of Light", "100%"], ["Remove State: ", "Aura of Vapour", "100%"], ["Remove State: ", "Aura of Flames", "100%"], ["Remove State: ", "Aura of Souls", "100%"], ["Remove State: ", "Tailwind", "100%"], ["Remove State: ", "Winter", "100%"], ["Remove State: ", "Ice Wall", "100%"], ["Remove State: ", "Guard", "100%"], ["Remove State: ", "Bunkered Down", "100%"], ["Remove State: ", "Mystic Armour", "100%"], ["Remove State: ", "Dark Shroud", "100%"], ["Remove State: ", "Particle Shell", "100%"], ["Remove State: ", "Flameskin", "100%"], ["Remove State: ", "Magic Might", "100%"], ["Remove State: ", "Temp. Immortal", "100%"], ["Remove State: ", "Provoke", "100%"], ["Remove State: ", "Holy Aura", "100%"], ["Remove State: ", "Force of the Air", "100%"], ["Remove State: ", "Wrath of Darkness", "100%"], ["Remove State: ", "Inspired", "100%"], ["Remove State: ", "Particle Shell", "100%"], ["Remove State: ", "Hawk-Eyed", "100%"], ["Remove State: ", "Leadership", "100%"], ["Remove State: ", "Terraform", "100%"], ["Remove State: ", "Camouflaged", "100%"], ["Remove State: ", "Drought", "100%"], ["Remove State: ", "Drums of Ivory", "100%"], ["Remove State: ", "Coiled", "100%"], ["Remove State: ", "Arid Desolation", "100%"], ["Remove State: ", "Standing Stones", "100%"], ["Remove State: ", "Intangible", "100%"], ["Remove State: ", "Illusory Clones", "100%"], ["Remove State: ", "Weigh Anchor", "100%"], ["Remove State: ", "Land Ahoy!", "100%"], ["Remove State: ", "Heave Ho!", "100%"], ["Remove State: ", "Congealed", "100%"]]
+Effects and Traits: [["Remove Buff: ", "MHP"], ["Remove Buff: ", "MMP"], ["Remove Buff: ", "ATK"], ["Remove Buff: ", "DEF"], ["Remove Buff: ", "MAT"], ["Remove Buff: ", "MDF"], ["Remove Buff: ", "AGI"], ["Remove Buff: ", "LUK"], ["Remove State: ", "Magic Reflect", "100%"], ["Remove State: ", "Aura of Earth", "100%"], ["Remove State: ", "Parry Stance", "100%"], ["Remove State: ", "Aura of Storms", "100%"], ["Remove State: ", "Aura of Darkness", "100%"], ["Remove State: ", "Aura of Light", "100%"], ["Remove State: ", "Aura of Vapour", "100%"], ["Remove State: ", "Aura of Flames", "100%"], ["Remove State: ", "Aura of Souls", "100%"], ["Remove State: ", "Tailwind", "100%"], ["Remove State: ", "Winter", "100%"], ["Remove State: ", "Ice Wall", "100%"], ["Remove State: ", "Guard", "100%"], ["Remove State: ", "Bunkered Down", "100%"], ["Remove State: ", "Mystic Armour", "100%"], ["Remove State: ", "Dark Shroud", "100%"], ["Remove State: ", "Particle Shell", "100%"], ["Remove State: ", "Flameskin", "100%"], ["Remove State: ", "Magic Might", "100%"], ["Remove State: ", "Temp. Immortal", "100%"], ["Remove State: ", "Provoke", "100%"], ["Remove State: ", "Holy Aura", "100%"], ["Remove State: ", "Force of the Air", "100%"], ["Remove State: ", "Wrath of Darkness", "100%"], ["Remove State: ", "Inspired", "100%"], ["Remove State: ", "Particle Shell", "100%"], ["Remove State: ", "Hawk-Eyed", "100%"], ["Remove State: ", "Leadership", "100%"], ["Remove State: ", "Terraform", "100%"], ["Remove State: ", "Camouflaged", "100%"], ["Remove State: ", "Drought", "100%"], ["Remove State: ", "Drums of Ivory", "100%"], ["Remove State: ", "Coiled", "100%"], ["Remove State: ", "Arid Desolation", "100%"], ["Remove State: ", "Standing Stones", "100%"], ["Remove State: ", "Intangible", "100%"], ["Remove State: ", "Illusory Clones", "100%"], ["Remove State: ", "Weigh Anchor", "100%"], ["Remove State: ", "Land Ahoy!", "100%"], ["Remove State: ", "Heave Ho!", "100%"], ["Remove State: ", "Congealed", "100%"]]
 ---
 Id 167: Sacred Light
-Desc: Heal all allies significantly and cures Fear.
+Desc: Heal all allies significantly and cures \T[State,31]Fear\T[].
 Skill Class: Magic
 Cost: 65MP
 Skill Type: HP Recover
@@ -1571,7 +1580,7 @@ Scope: All Allies
 Effects and Traits: [["Recover HP: ", "30%", ""], ["Remove State: ", "Fear", "100%"]]
 ---
 Id 168: Blade Typhoon
-Desc: Spin a whirlpool of water and ice to cast at your target. Can cause Confusion, but will drench them.
+Desc: Spin a whirlpool of water and ice to cast at your target. Can cause \T[State,7]Confusion\T[], but will \T[State,65]drench\T[] them.
 Skill Class: Abilites
 Cost: 70MP
 Skill Type: HP Damage
@@ -1583,19 +1592,19 @@ Scope: One Enemy
 Effects and Traits: [["Add State: ", "Confusion", "15%"], ["Add State: ", "Wet", "1000%"]]
 ---
 Id 169: Infernal Rain
-Desc: Hails fire and brimstone down upon your foes. High chance to burn and gives you 5 PR for each.
+Desc: Hails fire and brimstone down upon your foes. High chance to \T[State,30]Burn\T[] and gives you 5 PR for each.
 Skill Class: Magic
 Cost: 160MP
 Skill Type: HP Damage
 Formula: (a.mat * 6 - b.mdf) + 300
-Element: Fire/Dark
+Element: Fire
 Variance: 15
 Critical: false
 Scope: All Enemies
 Effects and Traits: [["Add State: ", "Burn", "50%"]]
 ---
 Id 170: Force of the Air
-Desc: A force of wind surrounds you, powering your attacks and increasing your EVA & CRI rate.
+Desc: A force of wind surrounds you, powering your attacks and increasing your EVA and CRI.
 Skill Class: Abilites
 Cost: 60MP
 Scope: The User
@@ -1605,35 +1614,35 @@ Id 171: Hyper Soul Bond
 Desc: Rebind the Soul and body of a fallen ally. 75% chance to revive and give you 5 PR.
 Skill Class: Magic
 Cost: 120MP
-Scope: One Ally (Dead)
+Scope: One Dead Ally
 Effects and Traits: [["Remove State: ", "Death", "100%"], ["Recover HP: ", "50%", ""]]
 ---
 Id 172: Blizzard
-Desc: Inflicts high damage, can Freeze, but varies a lot. Also, gives you an effect of Ice Wall.
+Desc: Inflicts high damage, can \T[State,26]Freeze\T[], but varies a lot. Also, gives you an effect of \T[State,37]Ice Wall\T[].
 Skill Class: Magic
 Cost: 100MP
 Skill Type: HP Damage
 Formula: (a.mat * 5 - b.mdf * 2) + 350
-Element: Ice/Dark
+Element: Ice
 Variance: 40
 Critical: true
 Scope: All Enemies
 Effects and Traits: [["Add State: ", "Freezing", "15%"], ["User State: ", "Ice Wall"]]
 ---
 Id 173: Annihilation Ray
-Desc: A beam of pure dark energy is fired towards the target. Removes ALL buffs and states, then may still inflict Fear.
+Desc: A beam of pure dark energy is fired towards the target. Removes ALL buffs and states, then may still inflict \T[State,31]Fear\T[].
 Skill Class: Magic
 Cost: 115MP
 Skill Type: HP Damage
 Formula: b.clear_states; (a.mat * 5 - b.mdf * 2) + 450
-Element: Dark/Dark
+Element: Dark
 Variance: 15
 Critical: true
 Scope: One Enemy
 Effects and Traits: [["Add State: ", "Fear", "30%"], ["Remove Buff: ", "MHP"], ["Remove Buff: ", "MMP"], ["Remove Buff: ", "ATK"], ["Remove Buff: ", "DEF"], ["Remove Buff: ", "MAT"], ["Remove Buff: ", "MDF"], ["Remove Buff: ", "AGI"], ["Remove Buff: ", "LUK"]]
 ---
 Id 174: Super Tailwind
-Desc: \}Gives the whole team Tailwind, Force of the Air effects, and you gain 3 PR for each.
+Desc: Gives the whole team \T[State,35]Tailwind\T[], \T[State,39]Force of the Air\T[], and you gain 3 PR for each.
 Skill Class: Magic
 Cost: 110MP
 Scope: All Allies
@@ -1647,7 +1656,7 @@ Scope: One Ally
 Effects and Traits: [["Add State: ", "Temp. Immortal", "100%"]]
 ---
 Id 176: Impale
-Desc: Violently stab your opponent, inflicting huge damage that ignores DEF. Extreme chance to bleed.
+Desc: Violently stab your opponent, inflicting huge damage that ignores DEF. Extreme chance to \T[State,32]Bleed\T[].
 Skill Class: Abilites
 Cost: 45PR
 Skill Type: HP Damage
@@ -1658,19 +1667,19 @@ Scope: One Enemy
 Effects and Traits: [["Add State: ", "Bleeding", "80%"]]
 ---
 Id 177: Blazing Beatdown
-Desc: Channel the ferocity of a roaring fire. High chance to inflict burn but will lower their DEF and MDF.
+Desc: Channel the ferocity of a roaring fire. High chance to inflict \T[State,30]Burn\T[] but will lower their DEF and MDF.
 Skill Class: Abilites
 Cost: 125MP
 Skill Type: HP Damage
 Formula: (a.atk * 5 - b.def * 2) + 450
-Element: Fire/Dark
+Element: Fire
 Variance: 10
 Critical: true
 Scope: One Enemy
 Effects and Traits: [["Add State: ", "Burn", "60%"], ["Add Debuff: ", "MDF", "3 turns"], ["Add Debuff: ", "DEF", "3 turns"]]
 ---
 Id 178: Crushing Squall
-Desc: \}Evoke wind and lightning to slam a target with immense force. This is guaranteed crit if the target is Knocked Over. Small chance to also Paralyze.
+Desc: Evoke wind and lightning to slam a target with immense force. This is guaranteed crit if the target is \T[State,27]Knocked Over\T[]. Small chance to also \T[State,7]Paralyze\T[].
 Skill Class: Abilites
 Cost: 25PR
 Skill Type: HP Damage
@@ -1692,12 +1701,12 @@ Critical: true
 Scope: One Enemy
 ---
 Id 180: Ultimate Priming Surge
-Desc: Surge magic into an ally's Soul to attempt to accelerate reaching Primed forme.
+Desc: Surge magic into an ally's Soul to attempt to accelerate reaching \T[State,34]Primed forme\T[].
 Skill Class: Magic
 Cost: 300MP
 Skill Type: HP Damage
 Formula: 2500
-Element: Soul/Dark
+Element: Soul
 Variance: 20
 Critical: false
 Scope: One Ally
@@ -1708,22 +1717,21 @@ Skill Class: Magic
 Cost: 180MP
 Skill Type: HP Damage
 Formula: ((a.atk + a.mat) * 6) + 450
-Element: Ice/Dark
+Element: Ice
 Variance: 15
 Critical: true
 Scope: One Enemy
 Effects and Traits: [["Add State: ", "Bleeding", "100%"], ["Add State: ", "Freezing", "100%"]]
 ---
 Id 182: Wrath of Darkness
-Desc: Temporarily transform into a shadow, gaining many
-traits (including Immortality) for the duration.
+Desc: Temporarily transform into a shadow, gaining many traits (including Immortality) for the duration.
 Skill Class: Magic
 Cost: 50PR
 Scope: The User
 Effects and Traits: [["Add State: ", "Wrath of Darkness", "100%"]]
 ---
 Id 183: Hurricane Assault
-Desc: Attack everyone with the force of a tropical cyclone. Massive damage, can't miss, and will Knock Over the targets.
+Desc: Attack everyone with the force of a tropical cyclone. Massive damage, can't miss, and will \T[State,27]Knock Over\T[] the targets.
 Skill Class: Abilites
 Cost: 200MP
 Skill Type: HP Damage
@@ -1735,12 +1743,12 @@ Scope: All Enemies
 Effects and Traits: [["Add State: ", "Knocked Over", "1000%"]]
 ---
 Id 184: Smite
-Desc: Smite down a target with holy justice. Inflicts high damage, will Blind, and activates Holy Aura.
+Desc: Smite down a target with holy justice. Inflicts high damage, will \T[State,3]Blind\T[], and activates \T[State,28]Holy Aura\T[].
 Skill Class: Magic
 Cost: 230MP
 Skill Type: HP Damage
 Formula: (a.mat * 6 - b.mdf) + 350
-Element: Light/Dark
+Element: Light
 Variance: 20
 Critical: true
 Scope: One Enemy
@@ -1767,7 +1775,7 @@ Critical: true
 Scope: One Enemy
 ---
 Id 188: Bunker Down
-Desc: \}Extend your shield or armour around you, increasing your DEF and MDF drastically, but restricts your movement.
+Desc: Extend your shield or armour around you, increasing your DEF and MDF drastically, but restricts your movement.
 Skill Class: Abilites
 Scope: The User
 Effects and Traits: [["Add State: ", "Bunkered Down", "100%"]]
@@ -1779,7 +1787,7 @@ Scope: The User
 Effects and Traits: [["Remove State: ", "Bunkered Down", "100%"]]
 ---
 Id 190: Temperature Shock
-Desc: An attack that exploits a targets's afflictions. Good damage that doubles if the target is Freezing or Burned. Quadrupled if both.
+Desc: An attack that exploits a targets's afflictions. Good damage that doubles if the target is \T[State,26]Freezing\T[] or \T[State,30]Burned\T[]. Quadrupled if both.
 Skill Class: Magic
 Cost: 50MP
 Skill Type: HP Damage
@@ -1800,7 +1808,7 @@ Critical: true
 Scope: One Enemy
 ---
 Id 192: Nature's Impact
-Desc: \}Blast all opponents with a mighty gust of wind full of splinters of wood and jagged rocks. Very likely to Knock Over targets.
+Desc: Blast all opponents with a mighty gust of wind full of splinters of wood and jagged rocks. Very likely to \T[State,27]Knock Over\T[] targets.
 Skill Class: Magic
 Cost: 60MP
 Skill Type: HP Damage
@@ -1820,16 +1828,16 @@ Variance: 20
 Critical: true
 Scope: 2 Random Enemies
 ---
-Id 194: Butter
-Desc: Butter your target, and if that doesn't work, use more butter.
-Skill Class: Abilites
+Id 194: Gild
+Desc: Cover a target with a thin layer of gold, potentially ristricting their movement.
+Skill Class: Magic
 Cost: 30MP
 Skill Type: HP Damage
-Formula: a.atk * 3 - b.def
+Formula: a.mat * 3 - b.mdf
 Variance: 20
 Critical: true
 Scope: One Enemy
-Effects and Traits: [["Add State: ", "Buttered", "25%"]]
+Effects and Traits: [["Add State: ", "Gilded", "25%"]]
 ---
 Id 195: Symbol Breaker Attack
 Desc: Damages the enemy. Symbol Breaker version.
@@ -1841,54 +1849,54 @@ Critical: true
 Scope: 3 Random Enemies
 ---
 Id 196: Fishslap
-Desc: Wield your presumably wet and slimy fish as a mighty weapon to assault your foes. This can confuse people.
+Desc: Wield your presumably wet and slimy fish as a mighty weapon to assault your foes. This can \T[State,5]Confuse\T[] people.
 Skill Class: Abilites
 Skill Type: HP Damage
 Formula: 50 + (a.atk * 4 - b.def * 2)
-Element: Water/Dark
+Element: Water
 Variance: 35
 Critical: true
 Scope: One Enemy
 Effects and Traits: [["Add State: ", "Confusion", "15%"], ["Add State: ", "Wet", "10%"]]
 ---
 Id 197: Glacial Hyperslash
-Desc: \}Unleash all of your power into a single slash of the ultimate cold. Will Frostbite, also heals you and gives you PR.
+Desc: Unleash all of your power into a single slash of the ultimate cold. Will \T[State,67]Frostbite\T[], also heals you and gives you PR.
 Skill Class: Abilites
 Cost: 250MP
 Skill Type: HP Drain
 Formula: 1000 + a.atk * 10
-Element: Ice/Dark
+Element: Ice
 Variance: 30
 Critical: true
 Scope: One Enemy
 Effects and Traits: [["Add State: ", "Frostbite", "1000%"]]
 ---
 Id 198: Windswept Hypershot
-Desc: \}Unleash all of your power into a single shot of the ultimate wind. Will knock over, also heals you and gives you PR.
+Desc: Unleash all of your power into a single shot of the ultimate wind. Will knock over, also heals you and gives you PR.
 Skill Class: Abilites
 Cost: 250MP
 Skill Type: HP Drain
 Formula: 1000 + a.atk * 10
-Element: Air/Dark
+Element: Air
 Variance: 30
 Critical: true
 Scope: One Enemy
 Effects and Traits: [["Add State: ", "Knocked Over", "1000%"]]
 ---
 Id 199: Armageddon Hyperslash
-Desc: \}Unleash all of your power into a single slash of the ultimate darkness. Will frighten, also heals you and gives you PR.
+Desc: Unleash all of your power into a single slash of the ultimate darkness. Will frighten, also heals you and gives you PR.
 Skill Class: Abilites
 Cost: 250MP
 Skill Type: HP Drain
 Formula: 1000 + a.atk * 10
-Element: Dark/Dark
+Element: Dark
 Variance: 30
 Critical: true
 Scope: One Enemy
 Effects and Traits: [["Add State: ", "Fear", "1000%"]]
 ---
 Id 200: Sacred Hyperspell
-Desc: \}Unleash all of your power into a single recovery of the ultimate strength. Fully restores the entire party.
+Desc: Unleash all of your power into a single recovery of the ultimate strength. Fully restores the entire party.
 Skill Class: Abilites
 Cost: 250MP
 Scope: All Allies
@@ -1898,7 +1906,7 @@ Desc: Focus your Soul power to restore 25% MP, at the cost of 10% HP.
 Skill Class: Abilites
 Cost: 15PR
 Scope: The User
-Effects and Traits: [["Recover MP: ", "25%", ""], ["Recover HP: ", "-10%", ""]]
+Effects and Traits: [["Recover MP: ", "25%", ""], ["Lose HP: ", "-10%", ""]]
 ---
 Id 202: Mark Target
 Desc: Mark a target. That target takes increased damage from all sources and inflicts less damage to you. Can fail.
@@ -1913,7 +1921,7 @@ Skill Class: Magic
 Cost: 70MP
 Skill Type: HP Damage
 Formula: 200 + a.mat * 3 - b.mdf
-Element: Storm/Dark
+Element: Storm
 Variance: 10
 Critical: true
 Scope: All Enemies
@@ -1927,28 +1935,28 @@ Scope: One Ally
 Effects and Traits: [["Add State: ", "Mystic Armour", "100%"]]
 ---
 Id 205: Spear Attack
-Desc: Damages the enemy, ignoring their DEF.
+Desc: Damages the enemy, ignoring some DEF.
 Skill Class: None
 Skill Type: HP Damage
-Formula: a.atk * 3.5
+Formula: a.atk * 4 - b.def * 1.5
 Variance: 15
 Critical: true
 Scope: One Enemy
 ---
 Id 206: Acid Spray
-Desc: Spray a jet of acidic fluid towards a target, ignoring MDF. Can Burn the target or reduce their defences.
+Desc: Spray a jet of acidic fluid towards a target, ignoring MDF. Can \T[State,30]Burn\T[] the target or \T[State,60]reduce their defences\T[].
 Skill Class: Abilites
 Cost: 5PR
 Skill Type: HP Damage
 Formula: 100 + (a.mat * 2)
-Element: Nature/Dark
+Element: Nature
 Variance: 20
 Critical: false
 Scope: One Enemy
 Effects and Traits: [["Add State: ", "Burn", "15%"], ["Add State: ", "Acid Damage", "30%"]]
 ---
 Id 207: Scythe Cyclone
-Desc: Spin quickly, brandishing your scythe as you go. Can bleed.
+Desc: Spin quickly, brandishing your scythe as you go. Can \T[State,32]Bleed\T[].
 Skill Class: Abilites
 Cost: 35PR
 Skill Type: HP Damage
@@ -1990,12 +1998,12 @@ Scope: One Enemy
 Effects and Traits: [["Add Debuff: ", "ATK", "5 turns"]]
 ---
 Id 211: Cauterise
-Desc: Inflicts small damage to an ally, granting at least 15 PR, staunching Bleeding, and applying good HRG for a couple turns.
+Desc: Inflicts small damage to an ally, granting at least 15 PR, staunching \T[State,32]Bleeding\T[], and applying good HRG for a couple turns.
 Skill Class: Abilites
 Cost: 10PR
 Skill Type: HP Damage
 Formula: 700 - b.def
-Element: Fire/Dark
+Element: Fire
 Variance: 10
 Critical: false
 Scope: One Ally
@@ -2013,33 +2021,33 @@ Scope: One Enemy
 Effects and Traits: [["Add State: ", "Death", "15%"]]
 ---
 Id 213: Defensive Stance
-Desc: Step back into a defensive stance, prepared for anything that comes your way. Grants parry mode and raises DEF.
+Desc: Step back into a defensive stance, prepared for anything that comes your way. Grants \T[State,18]Parry Stance\T[] and raises DEF.
 Skill Class: Abilites
 Cost: 15PR
 Scope: The User
-Effects and Traits: [["Add State: ", "Parry Mode", "100%"], ["Add Buff: ", "DEF", "3 turns"]]
+Effects and Traits: [["Add State: ", "Parry Stance", "100%"], ["Add Buff: ", "DEF", "3 turns"]]
 ---
 Id 214: Hawk-Eyed
-Desc: \}Focus to new heights and hit more shots as a critical for a short time. Taking damage can cause you to lose focus. This skill will go last.
+Desc: Focus to new heights and hit more shots as a critical for a short time. Taking damage can cause you to lose focus. This skill will go last.
 Skill Class: Abilites
 Cost: 25PR
 Scope: The User
 Effects and Traits: [["Add State: ", "Hawk-Eyed", "100%"]]
 ---
 Id 215: Particle Shell
-Desc: \}Form a protective bubble around an ally than makes them immune to incoming magical attacks for a time. Can break if it suffers too much physical damage.
+Desc: Form a protective bubble around an ally than makes them immune to incoming magical attacks for a time. Can break if it suffers too much physical damage.
 Skill Class: Magic
 Cost: 60MP
 Scope: One Ally
 Effects and Traits: [["Add State: ", "Particle Shell", "100%"]]
 ---
 Id 216: Soul Rend
-Desc: \}Tear apart at the very bond between soul and body keeping you alive. Deals enormous damage to a target and can instantly kill.
+Desc: Tear apart at the very bond between soul and body keeping you alive. Deals enormous damage to a target and can instantly kill.
 Skill Class: Abilites
 Cost: 150MP
 Skill Type: HP Damage
 Formula: 750 + (a.mat * 6 - b.mdf * 2)
-Element: Soul/Dark
+Element: Soul
 Variance: 25
 Critical: false
 Scope: One Enemy
@@ -2064,7 +2072,7 @@ Critical: true
 Scope: One Enemy
 ---
 Id 219: Shield Charge
-Desc: Brandishing your shield, ram into an opponent with full force. Will Stun your target. Uses your DEF for damage.
+Desc: Brandishing your shield, ram into an opponent with full force. Will \T[State,8]Stun\T[] your target. Uses your DEF for damage.
 Skill Class: Abilites
 Cost: 25PR
 Skill Type: HP Damage
@@ -2078,20 +2086,20 @@ Id 220: Valour's Beacon Attack
 Desc: Damages the enemy, ignoring their DEF. Chance to inspire an ally.
 Skill Class: None
 Skill Type: HP Damage
-Formula: a.atk * 3.5
+Formula: a.atk * 4 - b.def * 1.5
 Variance: 15
 Critical: true
 Scope: One Enemy
 ---
 Id 221: Lesser Prime
-Desc: Your ultimate Soul power is unleashed! Enter your PRIMED FORM!
+Desc: Your ultimate Soul power is unleashed! Enter your \T[State,34]PRIMED FORM\T[]!
 Skill Class: Abilites
 Cost: 100PR
 Scope: The User
 Effects and Traits: [["Add State: ", "Primed", "100%"]]
 ---
 Id 223: Sentinel's Radiance
-Desc: Heal an ally and remove Fear with a 50% chance to also apply Holy Aura.
+Desc: Heal an ally and remove \T[State,31]Fear\T[] with a 50% chance to also apply Holy Aura.
 Skill Class: Magic
 Cost: 10MP
 Skill Type: HP Recover
@@ -2102,11 +2110,11 @@ Scope: One Ally
 Effects and Traits: [["Remove State: ", "Fear", "100%"], ["Add State: ", "Holy Aura", "50%"]]
 ---
 Id 224: Candlewax
-Desc: Grab a nearby candle and toss its hot wax at a target. Can blind the target.
+Desc: Grab a nearby candle and toss its hot wax at a target. Can \T[State,3]Blind\T[] the target.
 Skill Class: Abilites
 Skill Type: HP Damage
 Formula: 200
-Element: Fire/Dark
+Element: Fire
 Variance: 50
 Critical: true
 Scope: 1 Random Enemy
@@ -2122,7 +2130,7 @@ Critical: true
 Scope: 1 Random Enemy
 ---
 Id 226: Tackle
-Desc: Tackle a target. Will knock over both the user and the target.
+Desc: Tackle an enemy. Will \T[State,27]Knock Over\T[] both the user and the target.
 Skill Class: Abilites
 Skill Type: HP Damage
 Formula: 100
@@ -2153,7 +2161,7 @@ Skill Class: Magic
 Cost: 75PR
 Skill Type: HP Damage
 Formula: 500 + (a.atk * 4) + (a.mat * 4)
-Element: Soul/Dark
+Element: Soul
 Variance: 15
 Critical: true
 Scope: One Enemy
@@ -2165,7 +2173,7 @@ Skill Class: Magic
 Cost: 75PR
 Skill Type: HP Damage
 Formula: 500 + (a.atk * 4) + (a.mat * 4)
-Element: Dark/Dark
+Element: Dark
 Variance: 15
 Critical: true
 Scope: One Enemy
@@ -2177,7 +2185,7 @@ Skill Class: Magic
 Cost: 75PR
 Skill Type: HP Damage
 Formula: 500 + (a.atk * 4) + (a.mat * 4)
-Element: Light/Dark
+Element: Light
 Variance: 15
 Critical: true
 Scope: One Enemy
@@ -2224,31 +2232,31 @@ Skill Class: Magic
 Scope: None
 ---
 Id 242: Thunderflash
-Desc: Casts a bolt of lightning at a target with a high chance to Blind.
+Desc: Casts a bolt of lightning at a target with a high chance to \T[State,3]Blind\T[].
 Skill Class: Magic
 Cost: 30MP
 Skill Type: HP Damage
 Formula: (a.mat * 4 - b.mdf * 2) + 100
-Element: Storm/Dark
+Element: Storm
 Variance: 20
 Critical: false
 Scope: One Enemy
 Effects and Traits: [["Add State: ", "Blind", "50%"]]
 ---
 Id 243: Tectonic Tremor
-Desc: Shake the ground beneath your feet with an earth-shattering fury. High chance to knock over.
+Desc: Shake the ground beneath your feet with an earth-shattering fury. High chance to \T[State,27]Knock Over\T[].
 Skill Class: Magic
 Cost: 65MP
 Skill Type: HP Damage
 Formula: (a.mat * 5 - b.mdf  * 2)  + 100
-Element: Earth/Dark
+Element: Earth
 Variance: 15
 Critical: false
 Scope: All Enemies
 Effects and Traits: [["Add State: ", "Knocked Over", "75%"]]
 ---
 Id 244: Terraform
-Desc: Change the terrain to your benefit. Raises your defences and increases CEV.
+Desc: Change the terrain to your benefit. Raises your defences and CEV.
 Skill Class: Magic
 Cost: 30MP
 Scope: The User
@@ -2262,38 +2270,38 @@ Scope: The User
 Effects and Traits: [["Add State: ", "Camouflaged", "100%"]]
 ---
 Id 246: Storm Surge
-Desc: Dash into a target powered by a mighty lightning strike. Moderate chance to inflict an effect of Thunderstorm.
+Desc: Dash into a target powered by a mighty lightning strike. Moderate chance to inflict an effect of \T[State,57]Thunderstorm\T[].
 Skill Class: Abilites
 Cost: 40MP
 Skill Type: HP Damage
 Formula: (a.mat * 5 - b.def  * 2 - b.mdf) + 150
-Element: Storm/Dark
+Element: Storm
 Variance: 15
 Critical: true
 Scope: One Enemy
 Effects and Traits: [["Add State: ", "Thunderstorm", "25%"]]
 ---
 Id 247: Infernal Lasceration
-Desc: Wield a whip of flame against your foe, high chance of causing Bleeding or a Burn.
+Desc: Wield a whip of flame against your foe, high chance of causing \T[State,32]Bleeding\T[] or a \T[State,30]Burn\T[].
 Skill Class: Abilites
 Cost: 100MP
 Skill Type: HP Damage
 Formula: (a.atk * 3 + a.mat * 2 - b.def * 2) + 250
-Element: Fire/Dark
+Element: Fire
 Variance: 20
 Critical: false
 Scope: One Enemy
 Effects and Traits: [["Add State: ", "Bleeding", "50%"], ["Add State: ", "Burn", "75%"]]
 ---
 Id 248: Reigning Misery
-Desc: Fill your target's mind with ideas of fear and doubt. Likely to make them Hopeless.
+Desc: Fill your target's mind with ideas of fear and doubt. Likely to make them \T[State,53]Hopeless\T[].
 Skill Class: Magic
 Cost: 50MP
 Scope: One Enemy
 Effects and Traits: [["Add State: ", "Hopeless", "100%"], ["Gain PR: ", "1000%"]]
 ---
 Id 249: Drowning Prison
-Desc: Attempt to encapsulate a target into a ball of suspended water, restricting their movement and drowning them.
+Desc: Attempt to encapsulate a target into a ball of suspended water, restricting their movement and \T[State,82]Drowning\T[] them.
 Skill Class: Magic
 Cost: 50MP
 Scope: One Enemy
@@ -2305,14 +2313,14 @@ Skill Class: Abilites
 Cost: 20PR
 Skill Type: MP Drain
 Formula: (a.mat / 2) - (b.mdf / 6)
-Element: Water/Dark
+Element: Water
 Variance: 10
 Critical: false
 Scope: One Enemy
 Effects and Traits: [["Add State: ", "Wet", "50%"]]
 ---
 Id 251: Absolution
-Desc: \}Free someone of their burdens. Removes Silence, Confusion, any curses, Hopelessness, Hexed, Hallucinations, and Weakening Field.
+Desc: Free someone of their accursed burdens.
 Skill Class: Magic
 Cost: 75MP
 Skill Type: HP Recover
@@ -2340,7 +2348,7 @@ Critical: false
 Scope: One Ally
 ---
 Id 254: Words Will Never Hurt Me
-Desc: Silences a target.
+Desc: \T[State,4]Silences\T[] a target.
 Skill Class: Abilites
 Cost: 10MP
 Scope: One Enemy
@@ -2406,11 +2414,16 @@ Cost: 5PR
 Scope: One Enemy
 Effects and Traits: [["Add State: ", "Echolocated", "100%"], ["Add State: ", "Headache", "15%"], ["Remove State: ", "Camouflaged", "100%"]]
 ---
-Id 263: Pheromone Trail
-Desc: Call forth additional Hornets to aid in battle.
+Id 263: Soothing Downpour
+Desc: Fire an arrow into the air that will explode into a bright flash of refreshing healing light for the whole party.
 Skill Class: Abilites
-Cost: 25PR
-Scope: The User
+Cost: 25MP
+Skill Type: HP Recover
+Formula: a.mat * 1.5
+Variance: 3
+Critical: false
+Scope: All Allies
+Effects and Traits: [["Recover HP: ", "20%", ""]]
 ---
 Id 264: Harrass
 Desc: As a group, swarm around a target for a while, restricting their actions and stinging as you go.
@@ -2434,17 +2447,17 @@ Id 267: Scavenge
 Desc: Eat the remains of a fallen comrade.
 Skill Class: Abilites
 Cost: 20PR
-Scope: One Ally (Dead)
+Scope: One Dead Ally
 ---
 Id 268: Sandscreen
-Desc: Brush sand towards 2 targets, potentially blinding them.
+Desc: Brush sand towards 2 targets, potentially \T[State,3]Blinding\T[] them.
 Skill Class: Abilites
 Cost: 10PR
 Scope: 2 Random Enemies
 Effects and Traits: [["Add State: ", "Blind", "70%"]]
 ---
 Id 269: The Abyss Stared Back
-Desc: Stare deeply into a target's eyes. Likely to make them fearful, and possibly even Hopeless.
+Desc: Stare deeply into a target's eyes. Likely to make them \T[State,31]Fearful\T[], and possibly even \T[State,53]Hopeless\T[].
 Skill Class: Abilites
 Cost: 50MP
 Scope: One Enemy
@@ -2467,7 +2480,7 @@ Skill Class: Abilites
 Cost: 20PR
 Skill Type: HP Damage
 Formula: 350 - b.def
-Element: Nature/Dark
+Element: Nature
 Variance: 10
 Critical: false
 Scope: All Enemies
@@ -2491,7 +2504,7 @@ Critical: true
 Scope: One Enemy
 ---
 Id 277: Catastrophic Impact
-Desc: Crush a feeble target with insurmountable force. Will always Stun and stack two DEF debuffs.
+Desc: Crush a feeble target with insurmountable force. Will always \T[State,8]Stun\T[] and stack two DEF debuffs.
 Skill Class: Abilites
 Cost: 65PR
 Skill Type: HP Damage
@@ -2509,12 +2522,12 @@ Scope: The User
 Effects and Traits: [["Add State: ", "Martyr's Heal", "1000%"]]
 ---
 Id 279: Arid Desolation
-Desc: \}Harness the dryness around you, gaining a Water immunity and changing your attack element to Earth - all after attacking every enemy.
+Desc: Harness the dryness around you, gaining a Water immunity and changing your attack element to Earth - all after attacking every enemy.
 Skill Class: Magic
 Cost: 55MP
 Skill Type: HP Damage
 Formula: ((a.mat * 4) + (a.atk * 2) - (b.def  * 2))  + 100
-Element: Earth/Dark
+Element: Earth
 Variance: 20
 Critical: false
 Scope: All Enemies
@@ -2527,16 +2540,16 @@ Cost: 25MP
 Scope: All Allies
 Effects and Traits: [["Add State: ", "Standing Stones", "100%"]]
 ---
-Id 281: Super Butter
-Desc: Butter all your targets, and if that doesn't work, use more butter.
-Skill Class: Abilites
+Id 281: Embellish
+Desc: Gild all hostiles.
+Skill Class: Magic
 Cost: 100MP
 Skill Type: HP Damage
-Formula: a.atk * 3 - b.def
+Formula: a.mat * 3 - b.mdf
 Variance: 20
-Critical: false
+Critical: true
 Scope: All Enemies
-Effects and Traits: [["Add State: ", "Buttered", "30%"]]
+Effects and Traits: [["Add State: ", "Gilded", "30%"]]
 ---
 Id 282: Voidgloom Attack
 Desc: Damages the enemy and drains their health. Voidgloom Reaper version.
@@ -2565,12 +2578,12 @@ Scope: All Allies
 Effects and Traits: [["Add Buff: ", "ATK", "3 turns"], ["Add Buff: ", "MAT", "3 turns"]]
 ---
 Id 285: Abyssal Smite
-Desc: Smite down a target with infernal punishment. Inflicts high damage and will inflict a Void Scar.
+Desc: Smite down a target with infernal punishment. Inflicts high damage and will inflict a \T[State,59]Void Scar\T[].
 Skill Class: Magic
 Cost: 280MP
 Skill Type: HP Damage
 Formula: (a.mat * 5 - b.mdf) + 450
-Element: Soul/Dark
+Element: Soul
 Variance: 20
 Critical: false
 Scope: One Enemy
@@ -2601,7 +2614,7 @@ Scope: One Enemy
 Effects and Traits: [["Add Debuff: ", "DEF", "1 turns"]]
 ---
 Id 289: Critical Force
-Desc: Hit a single target thrice, using your LUK for damage. Requires a bow.
+Desc: Hit a single target thrice, using your LUK for damage.
 Skill Class: Abilites
 Cost: 30PR
 Skill Type: HP Damage
@@ -2708,25 +2721,25 @@ Scope: All Allies
 Effects and Traits: [["Add Buff: ", "DEF", "4 turns"]]
 ---
 Id 303: Rolling Thunder
-Desc: Invoke the strike of a massive lightning strike, only to be heard by the foes a turn after.
+Desc: Invoke the strike of a massive lightning strike, only to be felt by the foes a turn after.
 Skill Class: Magic
 Cost: 100MP
 Scope: The User
 Effects and Traits: [["Add State: ", "Rolling Thunder", "100%"]]
 ---
 Id 304: Rolling Thunder
-Desc: The lightning strikes all foes, with a good chance to paralyze and a small chance to give Thunderstorm.
+Desc: The lightning finally strikes all foes.
 Skill Class: Unique
 Skill Type: HP Damage
 Formula: (a.mat * 4 - b.mdf) + 300
-Element: Storm/Dark
+Element: Storm
 Variance: 20
 Critical: true
 Scope: All Enemies
-Effects and Traits: [["Add State: ", "Paralysis", "25%"], ["Add State: ", "Thunderstorm", "10%"]]
+Effects and Traits: [["Add State: ", "Paralysis", "50%"], ["Add State: ", "Thunderstorm", "25%"]]
 ---
 Id 306: Envenomating Bite
-Desc: \fiPoisonous\fr monch.
+Desc: Venomous bite.
 Skill Class: Unique
 Cost: 10PR
 Skill Type: HP Damage
@@ -2744,12 +2757,12 @@ Scope: The User
 Effects and Traits: [["Add State: ", "Intangible", "100%"]]
 ---
 Id 308: Bramble Lash
-Desc: Wielding a thick whip of a thorny vine, attack your target with a good chance to Bleed.
+Desc: Wielding a thick whip of a thorny vine, attack your target with a good chance to \T[State,32]Bleed\T[].
 Skill Class: Abilites
 Cost: 20PR
 Skill Type: HP Damage
 Formula: 150 + (a.atk * 4 - b.def * 2)
-Element: Nature/Dark
+Element: Nature
 Variance: 10
 Critical: true
 Scope: One Enemy
@@ -2767,12 +2780,12 @@ Scope: The User
 Effects and Traits: [["Add Buff: ", "ATK", "5 turns"], ["Add Buff: ", "DEF", "5 turns"]]
 ---
 Id 310: Soul Degredation
-Desc: Damage the soul directly, hindering the target's ability to Prime. Very likely to also inflict a Void Scar.
+Desc: Damage the soul directly, hindering the target's ability to Prime. Very likely to also inflict a \T[State,59]Void Scar\T[].
 Skill Class: Abilites
 Cost: 150MP
 Skill Type: HP Damage
 Formula: b.tp -= 50; 500
-Element: Soul/Dark
+Element: Soul
 Variance: 99
 Critical: false
 Scope: One Enemy
@@ -2794,7 +2807,7 @@ Critical: true
 Scope: One Enemy
 ---
 Id 313: Identify
-Desc: Read up on a target's weaknesses, and make them known. Lowers the target's DEF and MDF permanently.
+Desc: Read up on a target's weaknesses and make them known. Lowers the target's DEF and MDF permanently.
 Skill Class: Abilites
 Cost: 20PR
 Scope: One Enemy
@@ -2817,26 +2830,26 @@ Critical: true
 Scope: One Enemy
 ---
 Id 316: Enduring Frostbite
-Desc: A powerful attack of concentrated ice that will always inflict a more painful version of Freezing.
+Desc: A powerful attack of concentrated ice that will always inflict a painful lasting effect.
 Skill Class: Abilites
 Cost: 120MP
 Skill Type: HP Damage
 Formula: (a.atk * 3) + (a.mat * 3) - (b.def * 2)
-Element: Ice/Dark
+Element: Ice
 Variance: 15
 Critical: true
 Scope: One Enemy
 Effects and Traits: [["Add State: ", "Frostbite", "1000%"]]
 ---
 Id 317: Weakening Field
-Desc: \}Grasp a target in an energy dense prison, disrupting the connection between soul and body. They cannot move in this time.
+Desc: Grasp a target in an energy dense prison, disrupting the connection between soul and body. They cannot move in this time.
 Skill Class: Magic
 Cost: 80MP
 Scope: One Enemy
 Effects and Traits: [["Add State: ", "Weakening Field", "100%"]]
 ---
 Id 318: Illusory Clones
-Desc: Generate copies of yourself, massively increasing EVA until you get damaged.
+Desc: Generate copies of yourself, massively increasing EVA until you are damaged.
 Skill Class: Magic
 Cost: 50MP
 Scope: The User
@@ -2855,7 +2868,7 @@ Skill Class: Magic
 Cost: 30MP
 Skill Type: MP Damage
 Formula: 50
-Element: Dark/Dark
+Element: Dark
 Variance: 90
 Critical: false
 Scope: One Enemy
@@ -2870,8 +2883,17 @@ Variance: 20
 Critical: true
 Scope: One Ally
 ---
+Id 322: Misericorde Attack
+Desc: Damages the enemy. Targets with 10% or fewer HP will die.
+Skill Class: None
+Skill Type: HP Damage
+Formula: d=a.atk * 4 - b.def * 2; d=b.hp if b.hp <= b.mhp / 10; d
+Variance: 20
+Critical: true
+Scope: One Enemy
+---
 Id 323: Salted Wound
-Desc: Damage doubles if the target is Bleeding.
+Desc: Damage doubles if the target is \T[State,32]Bleeding\T[].
 Skill Class: Abilites
 Cost: 25PR
 Skill Type: HP Damage
@@ -2886,21 +2908,21 @@ Skill Class: Magic
 Cost: 210MP
 Skill Type: HP Damage
 Formula: (a.mat * 5) - b.mdf
-Element: Storm/Dark
+Element: Storm
 Variance: 15
 Critical: true
 Scope: One Enemy
 Effects and Traits: [["Add State: ", "Thunderous Sunder", "1000%"]]
 ---
 Id 325: Encase
-Desc: \}Manipulate the ground beneath you to envelop a target under an earthen prison. They will be utterly immobile, but also invulnerable, for the duration. Will always go last in the turn order.
+Desc: Manipulate the ground beneath you to envelop a target under an earthen prison. They will be utterly immobile, but also invulnerable, for the duration. Will always go last in the turn order.
 Skill Class: Abilites
 Cost: 220MP
 Scope: One Enemy
 Effects and Traits: [["Add State: ", "Encased", "100%"]]
 ---
 Id 326: Echoes of Burdens
-Desc: Transfer \fievery single\fr state from the user to a target enemy.
+Desc: Transfer every single state from the user to a target enemy.
 Skill Class: Magic
 Cost: 100MP
 Skill Type: HP Damage
@@ -2959,7 +2981,7 @@ Critical: false
 Scope: All Enemies
 ---
 Id 333: Comfort
-Desc: \}\V[93] loves you and is showing affection. Recovers some HP and removes some niche states such as Swarmed or Constricted. Can also remove Fear, Savage, or Hopeless at a reduced rate.
+Desc: \}\V[93] loves you and is showing affection. Recovers some HP and can remove a variety of states.
 Skill Class: Unique
 Skill Type: HP Recover
 Formula: (50 + $game_variables[97]) * $game_variables[95]
@@ -3014,14 +3036,14 @@ Skill Class: Abilites
 Cost: 15PR
 Skill Type: HP Damage
 Formula: a.atk * 3
-Element: Earth/Dark
+Element: Earth
 Variance: 10
 Critical: true
 Scope: One Enemy
 Effects and Traits: [["Add State: ", "Bleeding", "30%"]]
 ---
 Id 340: Fester
-Desc: Damage doubles if the target is Plagued. Generates 10 PR.
+Desc: Damage doubles if the target is \T[State,95]Plagued\T[]. Generates 10 PR.
 Skill Class: Unique
 Cost: 50MP
 Skill Type: HP Damage
@@ -3031,45 +3053,45 @@ Critical: false
 Scope: One Enemy
 ---
 Id 341: Doomsay
-Desc: Damage doubles if the target has Fear or Hopeless.
+Desc: Damage doubles if the target has \T[State,31]Fear\T[] and \T[State,53]Hopeless\T[].
 Skill Class: Magic
 Cost: 55MP
 Skill Type: HP Damage
 Formula: c=(100+a.mat*4-b.mdf); c *= 2 if b.state?(53) || b.state?(31); c
-Element: Dark/Dark
+Element: Dark
 Variance: 20
 Critical: false
 Scope: One Enemy
 ---
 Id 342: Cryoshock
-Desc: Suddenly drop the temperature of the air around a target. Damage doubles if the target is already Freezing.
+Desc: Suddenly drop the temperature of the air around a target. Damage doubles if the target is already \T[State,26]Freezing\T[].
 Skill Class: Magic
 Cost: 35MP
 Skill Type: HP Damage
 Formula: c=(100+a.mat*4-b.mdf*2); c *= 2 if b.state?(26); c
-Element: Ice/Dark
+Element: Ice
 Variance: 20
 Critical: false
 Scope: One Enemy
 ---
 Id 343: Scarred Agony
-Desc: Damage doubles if the target is Void Scarred. 
+Desc: Damage doubles if the target is \T[State,59]Void Scarred\T[]. 
 Skill Class: Magic
 Cost: 60MP
 Skill Type: HP Damage
 Formula: c=(a.mat*4 - b.mdf); c *= 2 if b.state?(59); c
-Element: Soul/Dark
+Element: Soul
 Variance: 20
 Critical: false
 Scope: One Enemy
 ---
 Id 344: Noxious Culling
-Desc: Damage doubles if the target is Poisoned. 
+Desc: Damage doubles if the target is \T[State,2]Poisoned\T[].
 Skill Class: Unique
 Cost: 30MP
 Skill Type: HP Damage
 Formula: c=(100+a.mat*4-b.mdf*2); c *= 2 if b.state?(2); c
-Element: Nature/Dark
+Element: Nature
 Variance: 20
 Critical: false
 Scope: One Enemy
@@ -3079,7 +3101,7 @@ Desc: Attack
 Skill Class: Unique
 Skill Type: HP Damage
 Formula: (a.mat * 3 + a.atk * 3 - b.def) + 250
-Element: Earth/Dark
+Element: Earth
 Variance: 20
 Critical: false
 Scope: All Enemies
@@ -3097,12 +3119,12 @@ Scope: One Enemy
 Effects and Traits: [["Add State: ", "Stun", "50%"]]
 ---
 Id 348: Cremate
-Desc: \}Bring a fire so searing hot that it rips through anything in its path. Will always Burn if they survive. Also gives 25 PR.
+Desc: Bring a fire so searing hot that it rips through anything in its path. Will always \T[State,30]Burn\T[] if they survive. Also gives 25 PR.
 Skill Class: Magic
 Cost: 200MP
 Skill Type: HP Damage
 Formula: 3000 + (a.mat * 2)
-Element: Fire/Dark
+Element: Fire
 Variance: 15
 Critical: false
 Scope: One Enemy
@@ -3119,14 +3141,14 @@ Critical: true
 Scope: One Enemy
 ---
 Id 388: Opportunist's Instinct
-Desc: \}For a short time, your team gains a buff upon a critical hit. Boost ATK and LUK when they inflict a crit or massively buff DEF and EVA if they receive one.
+Desc: For a short time, your team gains a buff upon \T[State,151]inflicting\T[] or \T[State,152]receiving\T[] a critical hit.
 Skill Class: Abilites
 Cost: 15PR
 Scope: All Allies
 Effects and Traits: [["Add State: ", "Opportunist's Instinct", "100%"]]
 ---
 Id 389: Expert's Insight
-Desc: \}With a keen eye and honed instinct, you reveal the hidden flaws in every defense, allowing your allies to strike with precision. Raises CRI and all skills can crit.
+Desc: With a keen eye and honed instinct, you reveal the hidden flaws in every defense, allowing your allies to strike with precision. Raises CRI and all skills can crit.
 Skill Class: Abilites
 Cost: 50PR
 Scope: All Allies
@@ -3184,14 +3206,14 @@ Scope: All Allies
 Effects and Traits: [["Recover HP: ", "15%", ""], ["Recover MP: ", "15%", ""]]
 ---
 Id 396: Sanctuary of Still Waters
-Desc: \}Spawn a shallow pool of calm water that acts as a magical conduit. Allies regenerate MP each turn and skills cost slightly less MP for a few rounds.
+Desc: Spawn a shallow pool of calm water that acts as a magical conduit. Allies regenerate MP each turn and skills cost slightly less MP for a few rounds.
 Skill Class: Magic
 Cost: 50MP
 Scope: All Allies
 Effects and Traits: [["Add State: ", "Still Waters", "100%"]]
 ---
 Id 397: Tide Within
-Desc: \}Weaponise a target's water content, causing immense internal pain. Particularly effective against Water-element or Slime foes. Damage increases based on your MMP.
+Desc: Weaponise a target's water content, causing immense internal pain. Particularly effective against Water-element or Slime foes. Damage increases based on your MMP.
 Skill Class: Magic
 Cost: 100MP
 Skill Type: HP Damage
@@ -3203,7 +3225,7 @@ Scope: One Enemy
 Effects and Traits: [["Add State: ", "Fear", "20%"]]
 ---
 Id 398: Cinderbolt
-Desc: A bolt of fiery lightning strikes a foe. Also does a little MP damage with a very high chance to Burn.
+Desc: A bolt of fiery lightning strikes a foe. Also does a little MP damage with a very high chance to \T[State,30]Burn\T[].
 Skill Class: Magic
 Cost: 35MP
 Skill Type: HP Damage
@@ -3212,10 +3234,10 @@ Element: Fire/Storm
 Variance: 10
 Critical: true
 Scope: One Enemy
-Effects and Traits: [["Add State: ", "Burn", "80%"], ["Recover MP: ", "-5%", ""]]
+Effects and Traits: [["Add State: ", "Burn", "80%"], ["Lose MP: ", "-5%", ""]]
 ---
 Id 399: Steam Shroud
-Desc: \}Conjure a thick cloud of hot steam and engulf a target in it. After which, it will surround you, raising your ATK, MDF, and CNT.
+Desc: Conjure a thick cloud of hot steam and engulf a target in it. After which, it will surround you, raising your ATK, MDF, and CNT.
 Skill Class: Magic
 Cost: 45MP
 Skill Type: HP Damage
@@ -3227,7 +3249,7 @@ Scope: One Enemy
 Effects and Traits: [["Add State: ", "Burn", "20%"], ["Add State: ", "Wet", "5%"], ["User State: ", "Steam Shroud"]]
 ---
 Id 400: Brimstone
-Desc: A glob of molten rock and sulphur is cast towards a target. Debuffs DEF, and has a high chance to Burn or Stun.
+Desc: A glob of molten rock and sulphur is cast towards a target. Debuffs DEF, and has a high chance to \T[State,30]Burn\T[] or \T[State,8]Stun\T[].
 Skill Class: Magic
 Cost: 50MP
 Skill Type: HP Damage
@@ -3239,7 +3261,7 @@ Scope: One Enemy
 Effects and Traits: [["Add State: ", "Burn", "75%"], ["Add State: ", "Stun", "50%"], ["Add Debuff: ", "DEF", "4 turns"]]
 ---
 Id 401: Mirage
-Desc: Raise the air temperature greatly, slightly damaging enemies. The distorting light effectively Blinds them.
+Desc: Raise the air temperature greatly, slightly damaging enemies. The distorting light effectively \T[State,3]Blinds\T[] them.
 Skill Class: Magic
 Cost: 25MP
 Skill Type: HP Damage
@@ -3251,7 +3273,7 @@ Scope: All Enemies
 Effects and Traits: [["Add State: ", "Blind", "75%"]]
 ---
 Id 402: Stellar Flare
-Desc: \}Summon a bright light rivalling that of the sun, dealing some MP damage. Guaranteed to Blind all enemies though, and you gain 5PR for each.
+Desc: Summon a bright light rivalling that of the sun, dealing some MP damage. Guaranteed to \T[State,3]Blind\T[] all enemies, and you gain 5PR for each.
 Skill Class: Magic
 Cost: 70MP
 Skill Type: MP Damage
@@ -3263,7 +3285,7 @@ Scope: All Enemies
 Effects and Traits: [["Add State: ", "Blind", "1000%"]]
 ---
 Id 403: Hellbrand
-Desc: May fail. Inflicts moderate damage and, if successful, will Mark the target with a good chance to also Burn.
+Desc: May fail. Inflicts moderate damage and, if successful, will \T[State,56]Mark\T[] the target with a good chance to also \T[State,30]Burn\T[].
 Skill Class: Abilites
 Cost: 45MP
 Skill Type: HP Damage
@@ -3275,7 +3297,7 @@ Scope: One Enemy
 Effects and Traits: [["Add State: ", "Marked", "1000%"], ["Add State: ", "Burn", "20%"]]
 ---
 Id 404: Blazed Constriction
-Desc: Summon burning vines to erupt out of the ground and envelope a target with flaming thorns. Will also Burn.
+Desc: Summon burning vines to erupt out of the ground and envelope a target with flaming thorns.
 Skill Class: Magic
 Cost: 50MP
 Skill Type: HP Damage
@@ -3287,7 +3309,7 @@ Scope: One Enemy
 Effects and Traits: [["Add State: ", "Thorned", "100%"], ["Add State: ", "Burn", "100%"]]
 ---
 Id 405: Sub-Zero Conduit
-Desc: \}Slash a target with icicles that form a conductive network, then run a current through them to zap their allies. Can Bleed or Freeze the first target, then Paralyze the rest.
+Desc: Slash a target with icicles that form a conductive network, then run a current through them to zap their allies. Can \T[State,7]Paralyze\T[] the target's allies.
 Skill Class: Magic
 Cost: 110MP
 Skill Type: HP Damage
@@ -3299,19 +3321,20 @@ Scope: One Enemy
 Effects and Traits: [["Add State: ", "Bleeding", "40%"], ["Add State: ", "Freezing", "60%"]]
 ---
 Id 406: Permafrost
-Desc: Dig in for the long winter. Grant an ally exactly 50 MP and an empowered Ice Wall.
-Skill Class: Abilites
+Desc: Entomb a target under the ground, sealing them away with ice. While they are trapped, they can still take some magical damage.
+Skill Class: Magic
+Cost: 245MP
 Cost: 40PR
-Skill Type: MP Recover
-Formula: 50
+Skill Type: HP Damage
+Formula: a.atk + a.mat * 3 - b.mdf
 Element: Ice/Earth
-Variance: 0
+Variance: 5
 Critical: false
-Scope: One Ally
+Scope: One Enemy
 Effects and Traits: [["Add State: ", "Permafrost", "100%"]]
 ---
 Id 407: Wind Chill
-Desc: \}A gust of freezing air is blown against a target, with a chance to Knock Over. If the target is Wet, they will get Freezing, or they get Frostbitten if they are already.
+Desc: A gust of freezing air is blown against a target. If the target is Wet, they will get \T[State,26]Freezing\T[], or \T[State,67]Frostbitten\T[] if they are already.
 Skill Class: Magic
 Cost: 50MP
 Skill Type: HP Damage
@@ -3323,7 +3346,7 @@ Scope: One Enemy
 Effects and Traits: [["Add State: ", "Knocked Over", "15%"]]
 ---
 Id 408: Refraction
-Desc: \}A beam of light is split through an icy crystal, distributed between 3 random enemies. There is a chance they will be Blinded, and your MAT is buffed.
+Desc: A beam of light is split through an icy crystal, distributed between 3 random enemies. There is a chance they will be \T[State,3]Blinded\T[], and your MAT is buffed.
 Skill Class: Magic
 Cost: 35MP
 Skill Type: HP Damage
@@ -3335,7 +3358,7 @@ Scope: 3 Random Enemies
 Effects and Traits: [["Add State: ", "Blind", "10%"], ["User Buff: ", "MAT"]]
 ---
 Id 409: Spine Chiller
-Desc: \}Invoke unsettling thoughts into a target's mind. Moderate damage with a chance to cause Fear or Freezing. This spell gains damage and drains HP if the target is afraid.
+Desc: Invoke unsettling thoughts into a target's mind. Moderate damage with a chance to cause \T[State,31]Fear\T[] or \T[State,26]Freezing\T[]. This spell gains damage and drains HP if the target is afraid.
 Skill Class: Magic
 Cost: 55MP
 Skill Type: HP Damage
@@ -3347,7 +3370,7 @@ Scope: One Enemy
 Effects and Traits: [["Add State: ", "Fear", "30%"], ["Add State: ", "Freezing", "80%"]]
 ---
 Id 410: Crystalised Toxin
-Desc: Stab a needle of venom, frozen solid and extremely sharp, into your foe. Will Bleed and Poison if successful.
+Desc: Stab a needle of venom, frozen solid and extremely sharp, into your foe. Will \T[State,32]Bleed\T[] and \T[State,2]Poison\T[] if successful.
 Skill Class: Abilites
 Cost: 30PR
 Skill Type: HP Damage
@@ -3359,7 +3382,7 @@ Scope: One Enemy
 Effects and Traits: [["Add State: ", "Poison", "1000%"], ["Add State: ", "Bleeding", "1000%"]]
 ---
 Id 411: Conduction
-Desc: \}First douse your target with water to give them a Storm weakness, then zap them with electricity. Good chance to Paralyze.
+Desc: First douse your target with water to give them a Storm weakness, then zap them with electricity. Good chance to \T[State,7]Paralyze\T[].
 Skill Class: Magic
 Cost: 40MP
 Skill Type: HP Damage
@@ -3393,7 +3416,7 @@ Scope: One Enemy
 Effects and Traits: [["Add Debuff: ", "MDF", "3 turns"], ["Add Debuff: ", "MAT", "3 turns"]]
 ---
 Id 414: Nervous Cascade
-Desc: \}Channel raw bioelectricity to overwhelm a target's nervous system with jolts of power. Damage scales with target's MHP with a high chance to Paralyze.
+Desc: Channel raw bioelectricity to overwhelm a target's nervous system with jolts of power. Damage scales with target's MHP with a high chance to \T[State,7]Paralyze\T[].
 Skill Class: Magic
 Cost: 85MP
 Skill Type: HP Damage
@@ -3405,7 +3428,7 @@ Scope: One Enemy
 Effects and Traits: [["Add State: ", "Paralysis", "75%"]]
 ---
 Id 415: Seismic Spring
-Desc: \}A violent rumble opens the ground, ejecting a high-pressure water column mixed with jagged rock. Good chance to Stun or Wet.
+Desc: A violent rumble opens the ground, ejecting a high-pressure water column mixed with jagged rock. Good chance to \T[State,8]Stun\T[] or \T[State,65]Wet\T[].
 Skill Class: Magic
 Cost: 50MP
 Skill Type: HP Damage
@@ -3421,7 +3444,7 @@ Desc:
 Skill Class: None
 Skill Type: HP Damage
 Formula: a.mat + 100
-Element: Fire/Dark
+Element: Fire
 Variance: 10
 Critical: false
 Scope: All Enemies
@@ -3438,7 +3461,7 @@ Critical: false
 Scope: One Enemy
 ---
 Id 418: A Watery Grave
-Desc: \}Give your opponents a first-hand experience of succumbing to the depths. Deals very high damage and can cause various effects to all foes, including instant death.
+Desc: Give your opponents a first-hand experience of succumbing to the depths. Deals very high damage and can cause various effects to all foes, including instant death.
 Skill Class: Magic
 Cost: 150MP
 Skill Type: HP Damage
@@ -3450,7 +3473,7 @@ Scope: All Enemies
 Effects and Traits: [["Add State: ", "Death", "5%"], ["Add State: ", "Fear", "90%"], ["Add State: ", "Wet", "1000%"], ["Add State: ", "Drowning", "75%"], ["Add State: ", "Knocked Over", "25%"], ["Add State: ", "Hopeless", "50%"]]
 ---
 Id 419: Eutrophication
-Desc: \}Encapsulate a target in a ball of water that's thick with algae, Drowning them. Deals some damage (doubled if they're already Drowning) and likely to Poison.
+Desc: Encapsulate a target in a ball of water that's thick with algae, \T[State,82]Drowning\T[] them. Deals some damage (doubled if they're already Drowning) and likely to \T[State,2]Poison\T[].
 Skill Class: Magic
 Cost: 75MP
 Skill Type: HP Damage
@@ -3462,7 +3485,7 @@ Scope: One Enemy
 Effects and Traits: [["Add State: ", "Wet", "100%"], ["Add State: ", "Drowning", "50%"], ["Add State: ", "Poison", "50%"]]
 ---
 Id 420: Sandstorm
-Desc: \}Summon a thick cloud of sand to wash over the battlefield. Inflicts light damage but has a high chance to Knock Over and Blind. May also Confuse.
+Desc: Summon a thick cloud of sand to wash over the battlefield. Inflicts light damage but has a high chance to \T[State,27]Knock Over\T[] and \T[State,3]Blind\T[]. May also \T[State,5]Confuse\T[].
 Skill Class: Magic
 Cost: 45MP
 Skill Type: HP Damage
@@ -3474,7 +3497,7 @@ Scope: All Enemies
 Effects and Traits: [["Add State: ", "Blind", "40%"], ["Add State: ", "Knocked Over", "60%"], ["Add State: ", "Confusion", "55%"]]
 ---
 Id 421: Sacred Burial
-Desc: \}Deals good damage to all foes. If there are any dead members among them, prevents them being revived or otherwise interacted with. Very likely to also Silence.
+Desc: Deals good damage to all foes. If there are any dead members among them, prevents them being revived or otherwise interacted with. Very likely to also \T[State,4]Silence\T[].
 Skill Class: Magic
 Cost: 100MP
 Skill Type: HP Damage
@@ -3486,7 +3509,7 @@ Scope: All Enemies
 Effects and Traits: [["Add State: ", "Silence", "75%"]]
 ---
 Id 422: Desecrate
-Desc: \}Forcibly return a fallen ally to the living. 90% chance to revive, but does not heal much and they might acquire multiple ailments.
+Desc: Forcibly return a fallen ally to the living. 90% chance to revive, but does not heal much and they might acquire multiple ailments.
 Skill Class: Magic
 Cost: 80MP
 Skill Type: HP Recover
@@ -3494,11 +3517,11 @@ Formula: 500 + a.mat
 Element: Earth/Dark
 Variance: 25
 Critical: false
-Scope: One Ally (Dead)
+Scope: One Dead Ally
 Effects and Traits: [["Remove State: ", "Death", "100%"], ["Add State: ", "Plagued", "8%"], ["Add State: ", "Blind", "10%"], ["Add State: ", "Fear", "12%"], ["Add State: ", "Freezing", "12%"], ["Add State: ", "Stun", "10%"], ["Add State: ", "Silence", "8%"]]
 ---
 Id 423: Parasitic Roots
-Desc: \}Prey on a target's nutritional value and attack with thick roots. If successful, restricts their movement and you leech 8% health from them each turn. Doubled against plants.
+Desc: Prey on a target's nutritional value and attack with thick roots. If successful, restricts their movement and you leech 8% health from them each turn. Doubled against plants.
 Skill Class: Magic
 Cost: 65MP
 Skill Type: HP Damage
@@ -3510,7 +3533,7 @@ Scope: One Enemy
 Effects and Traits: [["Add State: ", "Parasitic Roots", "100%"]]
 ---
 Id 424: Firenado
-Desc: \}A vortex of air whirls flame high into the sky, creating a volatile column of fire, smoke, and ash. Damage, Burn chance, and cost increase on consecutive uses.
+Desc: A vortex of air whirls flame high into the sky, creating a volatile column of fire, smoke, and ash. Damage, \T[State,30]Burn chance\T[], and cost increase on consecutive uses.
 Skill Class: Magic
 Cost: 20MP
 Skill Type: HP Damage
@@ -3522,7 +3545,7 @@ Scope: One Enemy
 Effects and Traits: [["Add State: ", "Burn", "20%"]]
 ---
 Id 425: Plague Gale
-Desc: \}The sky grows dark and a thick wall of toxins and ash wash over the battlefield. Ignores MDF. Very likely to apply Plague and may even cause Fear.
+Desc: The sky grows dark and a thick wall of toxins and ash wash over the battlefield. Ignores MDF. Very likely to apply \T[State,95]Plague\T[] and may even cause \T[State,31]Fear\T[].
 Skill Class: Magic
 Cost: 60MP
 Skill Type: HP Damage
@@ -3534,7 +3557,7 @@ Scope: All Enemies
 Effects and Traits: [["Add State: ", "Plagued", "75%"], ["Add State: ", "Fear", "20%"]]
 ---
 Id 426: Eclipse
-Desc: \}Completely overshadow your target, draining their HP and instilling Fear into their eyes. Damage increases based on how much more HP you have than the target.
+Desc: Completely overshadow your target, draining their HP and instilling Fear into their eyes. Damage increases based on how much more HP you have than the target.
 Skill Class: Magic
 Cost: 70MP
 Skill Type: HP Drain
@@ -3570,14 +3593,14 @@ Scope: One Enemy
 Effects and Traits: [["Add State: ", "Necromorphosis", "100%"]]
 ---
 Id 429: Bless our Blades
-Desc: \}Call upon the Almighty to grace your weapons so that you may claim victory in His name. Raises ATK, HIT, CRI, and gain Light as an Attack Element.
+Desc: Call upon the Almighty to grace your weapons so that you may claim victory in His name. Raises ATK, HIT, CRI, and gain Light as an Attack Element.
 Skill Class: Abilites
 Cost: 60MP
 Scope: All Allies
 Effects and Traits: [["Add State: ", "Bless our Blades", "100%"]]
 ---
 Id 430: Steel our Wills
-Desc: \}Call upon the Almighty to bestow great courage and fortitude among your allies. Raises DEF, EVA, CEV, and immunity to Fear and Hopelessness.
+Desc: Call upon the Almighty to bestow great courage and fortitude among your allies. Raises DEF, EVA, CEV, and immunity to \T[State,31]Fear\T[] and \T[State,53]Hopelessness\T[].
 Skill Class: Abilites
 Cost: 60MP
 Scope: All Allies
@@ -3591,7 +3614,7 @@ Scope: All Allies
 Effects and Traits: [["Add State: ", "Double-Time It!", "100%"]]
 ---
 Id 432: Read the Field
-Desc: \}Any leader can bark orders, but the best ones know to consider what they're opponent is doing. Applies buffs to allies dependant on current enemy mindsets.
+Desc: Any leader can bark orders, but the best ones know to consider what they're opponent is doing. Applies buffs to allies dependant on current enemy mindsets.
 Skill Class: Abilites
 Cost: 15PR
 Scope: The User
@@ -3612,6 +3635,34 @@ Skill Class: Abilites
 Skill Type: HP Damage
 Formula: ((a.atk * 4) + a.mat) - (b.mdf) + 150
 Variance: 15
+Critical: true
+Scope: One Enemy
+---
+Id 435: Rimecoat Attack
+Desc: Damages the enemy, debuffing AGI and can \T[State,26]Freeze\T[].
+Skill Class: None
+Skill Type: HP Damage
+Formula: b.add_state(26) if b.debuff_level(6)==2; a.atk * 4 - b.def * 2
+Variance: 20
+Critical: true
+Scope: One Enemy
+Effects and Traits: [["Add Debuff: ", "AGI", "3 turns"]]
+---
+Id 436: Flamewrought Attack
+Desc: Damages the enemy, resetting \T[State,30]Burn\T[] or \T[State,3]Blind\T[] if applicable.
+Skill Class: None
+Skill Type: HP Damage
+Formula: b.add_state(3) if b.state?(3); b.add_state(30) if b.state?(30); a.atk*4-b.def*2
+Variance: 20
+Critical: true
+Scope: One Enemy
+---
+Id 437: Shard of Marrarock Attack
+Desc: Damages the enemy with extra damage based from DEF.
+Skill Class: None
+Skill Type: HP Damage
+Formula: (a.atk * 4 + a.def) - b.def * 2
+Variance: 20
 Critical: true
 Scope: One Enemy
 ---

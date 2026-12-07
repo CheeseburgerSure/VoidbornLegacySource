@@ -7,7 +7,7 @@ Scope: One Ally
 Occasion: Always
 Effects and Traits: [["Recover HP: ", "", "+500"]]
 Ingredients: [["Red Pearl Orchid", 1], ["Stalwort", 2], ["Bat Wings", 2]]
-Purchasable from: ["FortCharlie", "PeregrineShop", "TalburyMysticShop", "IfradShop", "Woman'sHouse", "Anvil'sMarketInterior", "MarrarockShop", "DauvillierShop", "Witch Hut", "StremleyShop", "SlumberwoodShop"]
+Purchasable from: ["FortCharlie", "PeregrineShop", "TalburyMysticShop", "IfradShop", "Woman'sHouse", "Anvil'sMarketInterior", "MarrarockShop", "DauvillierShop", "StremleyShop", "SlumberwoodShop"]
 Used for making: ["Ultimate Potion"]
 ---
 Id 2: Enhanced Potion
@@ -20,7 +20,7 @@ Occasion: Always
 Effects and Traits: [["Recover HP: ", "", "+2500"]]
 Brewing effects: [Flavour, [["Heal: 20"], ["Potency: +1"]]]
 Ingredients: [["Red Pearl Orchid", 2], ["Stalwort", 4], ["Bat Wings", 3], ["Juggernaut Leaf", 2], ["Slime Remedy", 1]]
-Purchasable from: ["FortCharlie", "TalburyMysticShop", "IfradShop", "Anvil'sMarketInterior", "DauvillierShop", "Witch Hut", "StremleyShop", "SlumberwoodShop"]
+Purchasable from: ["FortCharlie", "TalburyMysticShop", "IfradShop", "Anvil'sMarketInterior", "DauvillierShop", "StremleyShop", "SlumberwoodShop"]
 ---
 Id 3: Ultimate Potion
 Desc: An enchanted potion that restores all HP.
@@ -43,7 +43,7 @@ Scope: One Ally
 Occasion: Always
 Effects and Traits: [["Recover MP: ", "", "+50"]]
 Ingredients: [["Milk", 1], ["Blue-Blood Cherries", 2], ["Revel Weed", 2]]
-Purchasable from: ["FortCharlie", "TalburyMysticShop", "Woman'sHouse", "Anvil'sMarketInterior", "MarrarockShop", "DauvillierShop", "Witch Hut", "StremleyShop", "SlumberwoodShop"]
+Purchasable from: ["FortCharlie", "TalburyMysticShop", "Woman'sHouse", "Anvil'sMarketInterior", "MarrarockShop", "DauvillierShop", "StremleyShop", "SlumberwoodShop"]
 Used for making: ["Blazing Beverage"]
 ---
 Id 5: Sage's Water
@@ -56,12 +56,12 @@ Occasion: Always
 Effects and Traits: [["Recover MP: ", "", "+200"]]
 Brewing effects: [Flavour, [["Restore: 15"], ["Potency: +1.5"]]]
 Ingredients: [["Milk", 2], ["Blue-Blood Cherries", 3], ["Spirit Essence", 2], ["Revel Weed", 3], ["Yellow Fang", 1]]
-Dropped By: [["Stallion of Plague", "8%"], ["Stallion of War", "8%"], ["Stallion of Famine", "8%"], ["Stallion of Death", "8%"]]
-Purchasable from: ["FortCharlie", "TalburyMysticShop", "Anvil'sMarketInterior", "DauvillierShop", "Witch Hut", "StremleyShop", "SlumberwoodShop"]
+Dropped By: [["Stallion of Plague", "10%"], ["Stallion of War", "10%"], ["Stallion of Famine", "10%"], ["Stallion of Death", "10%"]]
+Purchasable from: ["FortCharlie", "TalburyMysticShop", "Anvil'sMarketInterior", "DauvillierShop", "StremleyShop", "SlumberwoodShop"]
 Used for making: ["Blessed Abjugation"]
 ---
 Id 6: Antidote
-Desc: Treats poison.
+Desc: Treats \T[State,2]Poison\T[].
 Type: Normal
 Price: 30G
 Consume: Yes
@@ -70,10 +70,10 @@ Occasion: Always
 Effects and Traits: [["Remove State: ", "Poison", "100%"]]
 Brewing effects: [Flavour, [["Treat: Poison"], ["Treat: Plagued"], ["Potency: +2"]]]
 Ingredients: [["Bei Root", 2], ["Hornet Venom", 1]]
-Purchasable from: ["FortCharlie", "EmwoodShop", "TalburyMarket", "PeregrineMarket/Shipyard", "Anvil'sMarketInterior", "Caravan park", "SlumberwoodShop"]
+Purchasable from: ["FortCharlie", "EmwoodShop", "TalburyMarket", "PeregrineMarket/Shipyard", "Anvil'sMarketInterior", "CaravanPark", "SlumberwoodShop"]
 ---
 Id 7: Dispel Herb
-Desc: A sought-after medicinal herb that can treat some obscure ailments such as Silence, Confusion, Paralysis, and Stun.
+Desc: A sought-after medicinal herb that can treat some obscure ailments such as \T[State,4]Silence\T[], \T[State,5]Confusion\T[], \T[State,7]Paralysis\T[], and \T[State,8]Stun\T[].
 Type: Normal
 Price: 200G
 Consume: Yes
@@ -81,8 +81,8 @@ Scope: One Ally
 Occasion: Always
 Effects and Traits: [["Remove State: ", "Silence", "100%"], ["Remove State: ", "Confusion", "100%"], ["Remove State: ", "Paralysis", "100%"], ["Remove State: ", "Stun", "100%"]]
 Brewing effects: [Flavour, [["Treat: Silence"], ["Treat: Stun"], ["Potency: -0.5"]]]
-Dropped By: [["Ravenous Mawchid", "8%"], ["Dreadstinger Hornet Swarm", "8%"]]
-Purchasable from: ["FortCharlie", "TalburyMarket", "Anvil'sMarketInterior", "Witch Hut", "Caravan park"]
+Dropped By: [["Ravenous Mawchid", "9%"], ["Dreadstinger Hornet Swarm", "8%"]]
+Purchasable from: ["FortCharlie", "TalburyMarket", "Anvil'sMarketInterior", "CaravanPark"]
 Used for making: ["Ancient Sage's Water"]
 ---
 Id 8: Elixir
@@ -95,7 +95,7 @@ Occasion: Always
 Effects and Traits: [["Recover HP: ", "100%", ""], ["Recover MP: ", "100%", ""]]
 Ingredients: [["Ultimate Potion", 1], ["Ancient Sage's Water", 1], ["Ghostfruit", 1], ["Spirit Essence", 3]]
 Dropped By: [["Void Leviathan", "10%"]]
-Purchasable from: ["TalburyMysticShop", "Anvil'sMarketInterior", "Witch Hut"]
+Purchasable from: ["TalburyMysticShop", "Anvil'sMarketInterior"]
 ---
 Id 9: Life Up
 Desc: Increases MHP by 50.
@@ -172,7 +172,7 @@ Effects and Traits: [["Increase Paramter: ", "LUK", 3]]
 Used for making: ["Riskmaster's Coin"]
 ---
 Id 17: Stalwort
-Desc: A natural painkiller. Recovers some HP and soothes Headaches.
+Desc: A natural painkiller. Recovers some HP and soothes \T[State,29]Headaches\T[].
 Type: Normal
 Price: 10G
 Consume: Yes
@@ -181,7 +181,7 @@ Occasion: Always
 Effects and Traits: [["Recover HP: ", "5%", ""], ["Remove State: ", "Headache", "100%"]]
 Brewing effects: [Flavour, [["Heal: 10"], ["Potency: +0"]]]
 Dropped By: [["Roots of Evil", "11%"], ["Throttleroot", "13%"]]
-Purchasable from: ["EmwoodTavern", "EmwoodShop", "TalburyMarket", "Anvil'sMarketInterior", "DauvillierShop", "Caravan park", "StremleyShop"]
+Purchasable from: ["EmwoodTavern", "EmwoodShop", "TalburyMarket", "Anvil'sMarketInterior", "DauvillierShop", "CaravanPark", "StremleyShop"]
 Used for making: ["Potion", "Enhanced Potion", "Ultimate Potion", "Slime Remedy", "Nature's Behest"]
 ---
 Id 18: Apple Juice
@@ -205,7 +205,7 @@ Scope: One Ally
 Occasion: Only in Battle
 Effects and Traits: [["Add Buff: ", "DEF", "200 turns"], ["Recover HP: ", "5%", "+75"]]
 Brewing effects: [Flavour, [["Buff: DEF"], ["Buff: MDF"], ["Potency: -1"]]]
-Purchasable from: ["EmwoodTavern", "PeregrInn", "TalburyOuterInn", "TalburyTavern", "TalburyMarket", "TheDivingFalconF1", "IfradShop", "FortBarry", "Caravan park", "StremleyInnPub", "StremleyShop", "SlumberwoodShop", "Pub/BreweryGF"]
+Purchasable from: ["EmwoodTavern", "PeregrInn", "TalburyOuterInn", "TalburyTavern", "TalburyMarket", "TheDivingFalconF1", "IfradShop", "FortBarry", "CaravanPark", "StremleyInnPub", "StremleyShop", "SlumberwoodShop", "Pub/BreweryGF"]
 Used for making: ["Magic Water", "Sage's Water", "Ancient Sage's Water"]
 ---
 Id 20: Apple
@@ -222,12 +222,12 @@ Purchasable from: ["FortCharlie", "EmwoodShop", "PeregrInn", "TalburyMarket", "P
 Id 21: Bread
 Desc: A loaf of baked bread. Recovers some HP.
 Type: Normal
-Price: 20G
+Price: 12G
 Consume: Yes
 Scope: One Ally
 Occasion: Always
 Effects and Traits: [["Recover HP: ", "5%", "+100"]]
-Purchasable from: ["FortCharlie", "EmwoodTavern", "EmwoodShop", "PeregrInn", "TalburyOuterInn", "PeregrineShop", "TalburyTavern", "TalburyShop", "TalburyMarket", "TheDivingFalconF1", "PeregrineMarket/Shipyard", "FlowemShop", "IfradShop", "Anvil'sMarketInterior", "DauvillierShop", "FortBarry", "Caravan park", "StremleyInnPub", "StremleyShop", "SlumberwoodShop", "Pub/BreweryGF", "DauvillierOldGarrison"]
+Purchasable from: ["FortCharlie", "EmwoodTavern", "EmwoodShop", "PeregrInn", "TalburyOuterInn", "PeregrineShop", "TalburyTavern", "TalburyShop", "TalburyMarket", "TheDivingFalconF1", "PeregrineMarket/Shipyard", "FlowemShop", "IfradShop", "Anvil'sMarketInterior", "DauvillierShop", "FortBarry", "CaravanPark", "StremleyInnPub", "StremleyShop", "SlumberwoodShop", "Pub/BreweryGF", "DauvillierOldGarrison"]
 ---
 Id 22: Prime Juice
 Desc: Fuels energy directly into your Soul, causing significant damage but increasing your PR.
@@ -255,7 +255,7 @@ Price: 20G
 Consume: Yes
 Scope: One Ally
 Occasion: Always
-Effects and Traits: [["Gain PR: ", "1000%"]]
+Effects and Traits: [["Gain PR: ", "10.0%"]]
 ---
 Id 25: Spirit Essence
 Desc: Silvery powder left behind by a defeated spirit. Useful in Alchemy.
@@ -265,9 +265,9 @@ Consume: No
 Scope: None
 Occasion: Never
 Brewing effects: [Potent, [["Potency: +1.5"]]]
-Dropped By: [["Wisp", "8%"], ["Weeping Wisp", "8%"], ["Guardian Spirit", "13%"], ["Volwrath", "100%"], ["Wailing Wisp", "8%"], ["Burning Spirit", "8%"], ["Forest Custodian", "13%"], ["Steward of the Mantle", "14%"]]
+Dropped By: [["Wisp", "8%"], ["Weeping Wisp", "10%"], ["Guardian Spirit", "13%"], ["Volwrath", "100%"], ["Wailing Wisp", "8%"], ["Burning Spirit", "8%"], ["Forest Custodian", "13%"], ["Steward of the Mantle", "14%"]]
 Purchasable from: ["PeregrineSecretShop"]
-Used for making: ["Sage's Water", "Elixir", "Ancient Sage's Water", "Flame Catalyst", "Icicle Catalyst", "Tempest Catalyst", "Ocean Catalyst", "Mountain Catalyst", "Sky Catalyst", "Astral Catalyst", "Night Catalyst", "Forest Catalyst", "Spectre's Regret", "Soulspite Longbow", "Whisperweave Vestment", "Shimmerveil Shroud"]
+Used for making: ["Sage's Water", "Elixir", "Soul Sliver", "Ancient Sage's Water", "Flame Catalyst", "Icicle Catalyst", "Tempest Catalyst", "Ocean Catalyst", "Mountain Catalyst", "Sky Catalyst", "Astral Catalyst", "Night Catalyst", "Forest Catalyst", "Spectre's Regret", "Soulspite Longbow", "Whisperweave Vestment", "Shimmerveil Shroud"]
 ---
 Id 26: Slimedrop
 Desc: Collected residue from a Slime. Useful in Alchemy.
@@ -277,7 +277,7 @@ Consume: No
 Scope: None
 Occasion: Never
 Brewing effects: [Flavour, [["PR: 10"], ["Potency: -1.5"]]]
-Dropped By: [["Blue Slime", "17%"], ["Green Slime", "20%"], ["Purple Slime", "17%"], ["Pink Slime", "20%"], ["Black Pus", "33%"], ["Sickening Ooze", "50%"], ["Orange Slime", "20%"], ["Orange Slime", "10%"]]
+Dropped By: [["Blue Slime", "20%"], ["Green Slime", "20%"], ["Purple Slime", "17%"], ["Pink Slime", "20%"], ["Black Pus", "33%"], ["Sickening Ooze", "50%"], ["Orange Slime", "20%"], ["Orange Slime", "10%"]]
 Purchasable from: ["TalburyMarket", "Anvil'sMarketInterior"]
 Used for making: ["Slime Remedy"]
 ---
@@ -288,7 +288,7 @@ Price: 18G
 Consume: No
 Scope: None
 Occasion: Never
-Dropped By: [["Bat", "14%"], ["Cave Bat", "13%"], ["Black Lidra", "9%"], ["Green Lidra", "10%"]]
+Dropped By: [["Bat", "20%"], ["Cave Bat", "13%"], ["Black Lidra", "9%"], ["Green Lidra", "10%"]]
 Purchasable from: ["TalburyMarket"]
 Used for making: ["Potion", "Enhanced Potion", "Ultimate Potion", "Bat's Sight"]
 ---
@@ -299,12 +299,12 @@ Price: 16G
 Consume: No
 Scope: None
 Occasion: Never
-Dropped By: [["Spider", "13%"], ["White Widow", "33%"], ["Thunder Spider", "11%"]]
+Dropped By: [["Spider", "14%"], ["White Widow", "33%"], ["Thunder Spider", "11%"]]
 Purchasable from: ["TalburyMarket", "Anvil'sMarketInterior"]
 Used for making: ["Cotton", "Whisperweave Vestment"]
 ---
 Id 30: Hornet Venom
-Desc: The venom of a giant Hornet. Useful in Alchemy.
+Desc: The venom of a giant hornet. Useful in Alchemy.
 Type: Normal
 Price: 26G
 Consume: Yes
@@ -312,19 +312,18 @@ Scope: One Ally
 Occasion: Always
 Effects and Traits: [["Add State: ", "Poison", "100%"]]
 Brewing effects: [Potent, [["Potency: -1.5"]]]
-Dropped By: [["Hornet", "14%"], ["Mad Hornet", "14%"], ["Hornet Swarm", "25%"], ["Mad Hornet Swarm", "33%"], ["Dreadstinger Hornet Swarm", "100%"]]
+Dropped By: [["Hornet", "20%"], ["Mad Hornet", "14%"], ["Hornet Swarm", "25%"], ["Mad Hornet Swarm", "33%"], ["Dreadstinger Hornet Swarm", "100%"]]
 Purchasable from: ["TalburyMarket"]
-Used for making: ["Antidote", "Snake's Vengeance", "Hornet's Wrath"]
+Used for making: ["Antidote", "Ashvine Coil", "Snake's Vengeance", "Hornet's Wrath"]
 ---
 Id 31: Ancient Insignia
 Desc: The insignia of a kingdom from a by-gone age. There may be a collector willing to trade for them.
 Type: Key
-Price: 30000G
+Price: 0G
 Consume: No
 Scope: None
 Occasion: Never
 Dropped By: [["Mimic", "2%"], ["Devillish Mimic", "3%"], ["Abhorent Mimic", "3%"]]
-Purchasable from: ["Anvil'sMarketInterior"]
 ---
 Id 32: Raxorium Ore
 Desc: An indescribably rare metal with wonderous traits. It's allegedly linked to some by-gone species.
@@ -334,7 +333,7 @@ Consume: No
 Scope: None
 Occasion: Never
 Dropped By: [["Harrison", "100%"], ["Rockleliege", "33%"], ["Atomic Bouldergeist", "4%"]]
-Used for making: ["Infermius Raxorium", "Elazireth Raxorium", "Zysargia Raxorium", "Tempora Raxorium", "Justicium Raxorium", "Maelsium Raxorium", "Avaking Raxorium", "Flame Catalyst", "Icicle Catalyst", "Tempest Catalyst", "Ocean Catalyst", "Mountain Catalyst", "Sky Catalyst", "Astral Catalyst", "Night Catalyst", "Forest Catalyst", "Voidgloom Reaper", "Voidfang Piercer", "Void's Eclipse", "Void Weaver's Loom", "Void-Wreathed Carapace", "Void-Wreathed Cloak", "Abyssal Voidguard", "Grasp of the Void", "Void Mistward", "Void-Breather's Cage", "Void Steppers", "Voidsoul Paragon", "Zysargia's Ward", "Tempora's Echo", "Maelsium's Reckoning", "Justicium's Blessing", "Infermius' Pyre", "Avaking's Benevolence", "Elazireth's Current", "Prismatic Morphguard"]
+Used for making: ["Infermius Raxorium", "Elazireth Raxorium", "Zysargia Raxorium", "Tempora Raxorium", "Justicium Raxorium", "Maelsium Raxorium", "Avaking Raxorium", "Soul Sliver", "Flame Catalyst", "Icicle Catalyst", "Tempest Catalyst", "Ocean Catalyst", "Mountain Catalyst", "Sky Catalyst", "Astral Catalyst", "Night Catalyst", "Forest Catalyst", "Voidgloom Reaper", "Voidfang Piercer", "Void's Eclipse", "Void Weaver's Loom", "Void-Wreathed Carapace", "Void-Wreathed Cloak", "Abyssal Voidguard", "Grasp of the Void", "Void Mistward", "Void-Breather's Cage", "Void Steppers", "Voidsoul Paragon", "Zysargia's Ward", "Tempora's Echo", "Maelsium's Reckoning", "Justicium's Blessing", "Infermius' Pyre", "Avaking's Benevolence", "Elazireth's Current", "Prismatic Morphguard"]
 ---
 Id 33: Infermius Raxorium
 Desc: A refined form of Raxorium in the element of Infermius. Useful in alchemy.
@@ -403,7 +402,7 @@ Price: 0G
 Consume: No
 Scope: None
 Occasion: Never
-Ingredients: [["Raxorium Ore", 1], ["Avaking Essence", 1], ["Ghostfruit", 3]]
+Ingredients: [["Raxorium Ore", 1], ["Avaking Essence", 1], ["Soul Sliver", 2]]
 Used for making: ["Energy of Avaking", "Avaking's Benevolence"]
 ---
 Id 40: Talbrian Ale
@@ -417,7 +416,7 @@ Effects and Traits: [["Recover HP: ", "4%", ""]]
 Purchasable from: ["TalburyOuterInn", "PeregrineShop", "TalburyTavern", "TalburyShop", "TheDivingFalconF1", "FlowemShop", "Anvil'sMarketInterior", "DauvillierOldGarrison"]
 ---
 Id 41: Slime Remedy
-Desc: A concoction of slime and some basic herbs creates a cream that can be used to soothe Burns.
+Desc: A concoction of slime and some basic herbs creates a cream that can be used to soothe \T[State,30]Burns\T[].
 Type: Normal
 Price: 49G
 Consume: Yes
@@ -438,7 +437,7 @@ Scope: One Ally
 Occasion: Always
 Effects and Traits: [["Recover HP: ", "3%", ""]]
 Brewing effects: [Base, [["Potency: +1.5"]]]
-Purchasable from: ["FortCharlie", "EmwoodTavern", "TalburyOuterInn", "PeregrineShop", "TalburyTavern", "TalburyShop", "TheDivingFalconF1", "PeregrineMarket/Shipyard", "FlowemShop", "Anvil'sMarketInterior", "MarrarockShop", "DauvillierShop", "FortBarry", "Caravan park", "StremleyInnPub", "StremleyShop", "Pub/BreweryGF", "Pub/BreweryStage", "DauvillierOldGarrison"]
+Purchasable from: ["FortCharlie", "EmwoodTavern", "TalburyOuterInn", "PeregrineShop", "TalburyTavern", "TalburyShop", "TheDivingFalconF1", "PeregrineMarket/Shipyard", "FlowemShop", "Anvil'sMarketInterior", "MarrarockShop", "DauvillierShop", "FortBarry", "CaravanPark", "StremleyInnPub", "StremleyShop", "Pub/BreweryGF", "Pub/BreweryStage", "DauvillierOldGarrison"]
 Used for making: ["Blazing Beverage"]
 ---
 Id 43: Bird Tranquiliser
@@ -470,7 +469,7 @@ Scope: None
 Occasion: Never
 Brewing effects: [Potent, [["Potency: +0.5"]]]
 Dropped By: [["Roots of Evil", "14%"], ["Throttleroot", "17%"]]
-Purchasable from: ["FortCharlie", "TalburyMarket", "PeregrineMarket/Shipyard", "Anvil'sMarketInterior", "Caravan park", "StremleyShop"]
+Purchasable from: ["FortCharlie", "TalburyMarket", "PeregrineMarket/Shipyard", "Anvil'sMarketInterior", "CaravanPark", "StremleyShop"]
 Used for making: ["Antidote", "Slime Remedy", "Apaslea", "Nature's Behest", "Gnarled Smasher", "Root Boots", "Lifevine Striders"]
 ---
 Id 46: Four-Leaf Clover
@@ -483,7 +482,6 @@ Occasion: Always
 Effects and Traits: [["Add State: ", "Lucky Charm", "100%"]]
 Brewing effects: [Flavour, [["Apply: Lucky Charm"], ["Potency: +0"]]]
 Purchasable from: ["TalburyMarket", "Anvil'sMarketInterior", "StremleyShop"]
-Used for making: ["Verdant Leafshroud"]
 ---
 Id 47: Revel Weed
 Desc: A weed that seems to grow in peace despite the presence of evil, reveling in it. Useful in Alchemy.
@@ -495,7 +493,7 @@ Occasion: Never
 Brewing effects: [Flavour, [["Treat: Fear"], ["Potency: +1.5"]]]
 Dropped By: [["Man-Eating Plant", "13%"], ["Blooming Hunger", "14%"]]
 Purchasable from: ["FortCharlie", "Anvil'sMarketInterior"]
-Used for making: ["Magic Water", "Sage's Water", "Ancient Sage's Water", "Apaslea", "Bat's Sight"]
+Used for making: ["Magic Water", "Sage's Water", "Ancient Sage's Water", "Apaslea", "Ashvine Coil", "Bat's Sight"]
 ---
 Id 48: Red Pearl Orchid
 Desc: A type of orchid with flowers that grow in perfect red spheres, hence the name. Useful in Alchemy.
@@ -505,7 +503,7 @@ Consume: No
 Scope: None
 Occasion: Never
 Brewing effects: [Flavour, [["Heal: 5"], ["Potency: +0.5"]]]
-Purchasable from: ["Anvil'sMarketInterior", "DauvillierShop", "Caravan park", "StremleyShop", "SlumberwoodShop"]
+Purchasable from: ["Anvil'sMarketInterior", "DauvillierShop", "CaravanPark", "StremleyShop", "SlumberwoodShop"]
 Used for making: ["Potion", "Enhanced Potion", "Ultimate Potion", "Deciduous Mantle"]
 ---
 Id 49: Everbloom
@@ -516,7 +514,7 @@ Consume: No
 Scope: None
 Occasion: Never
 Brewing effects: [Potent, [["Potency: +1"]]]
-Purchasable from: ["TalburyMarket", "FlowemShop", "FortBarry", "Caravan park"]
+Purchasable from: ["TalburyMarket", "FlowemShop", "FortBarry", "CaravanPark"]
 Used for making: ["Nature's Behest", "Deciduous Mantle", "Lifevine Striders"]
 ---
 Id 50: Juggernaut Leaf
@@ -527,8 +525,8 @@ Consume: No
 Scope: None
 Occasion: Never
 Brewing effects: [Flavour, [["Buff: DEF"], ["Buff: DEF"], ["Potency: -1.5"]]]
-Purchasable from: ["PeregrineMarket/Shipyard", "Anvil'sMarketInterior", "Caravan park", "SlumberwoodShop"]
-Used for making: ["Enhanced Potion", "Ultimate Potion", "Root Boots", "Deciduous Mantle", "Verdant Leafshroud", "Lifevine Striders"]
+Purchasable from: ["PeregrineMarket/Shipyard", "Anvil'sMarketInterior", "CaravanPark", "SlumberwoodShop"]
+Used for making: ["Enhanced Potion", "Ultimate Potion", "Root Boots", "Deciduous Mantle", "Lifevine Striders"]
 ---
 Id 51: Yellow Fang
 Desc: A plant who's thin flowers grows curving downwards, bearing similarity to fangs. Useful in Alchemy.
@@ -538,7 +536,7 @@ Consume: No
 Scope: None
 Occasion: Never
 Brewing effects: [Flavour, [["PR: 5"], ["Potency: +0.5"]]]
-Purchasable from: ["FortCharlie", "TalburyMarket", "Anvil'sMarketInterior", "Caravan park", "StremleyInnPub", "StremleyShop", "SlumberwoodShop"]
+Purchasable from: ["FortCharlie", "TalburyMarket", "Anvil'sMarketInterior", "CaravanPark", "StremleyInnPub", "StremleyShop", "SlumberwoodShop"]
 Used for making: ["Sage's Water", "Apaslea", "Snake's Vengeance", "Deciduous Mantle"]
 ---
 Id 52: Blue-Blood Cherries
@@ -561,7 +559,7 @@ Scope: The User
 Occasion: Only in Battle
 Effects and Traits: [["Add State: ", "Provoke", "100%"]]
 Brewing effects: [Flavour, [["Apply: Provoke"], ["Potency: +2.5"]]]
-Purchasable from: ["TalburyMarket", "Anvil'sMarketInterior", "Caravan park", "SlumberwoodShop"]
+Purchasable from: ["TalburyMarket", "Anvil'sMarketInterior", "CaravanPark", "SlumberwoodShop"]
 Used for making: ["Fish Oil Cream", "Apaslea"]
 ---
 Id 54: Herbal Recipes
@@ -643,8 +641,8 @@ Scope: None
 Occasion: Only from the Menu
 Purchasable from: ["TalburyMarket"]
 ---
-Id 62: Wind and How to Cast it
-Desc: A book expanding on the fundamentals of the Wind element.
+Id 62: Air and How to Cast it
+Desc: A book expanding on the fundamentals of the Air element.
 Type: Key
 Price: 250G
 Consume: No
@@ -653,12 +651,23 @@ Occasion: Only from the Menu
 Purchasable from: ["TalburyMarket"]
 ---
 Id 63: Tome of Upgrades
-Desc: \}A book written by the master of alchemy himself. It explains in great detail how to take some of the rarest and most powerful equipment of Adremesis to their full potential.
+Desc: A book written by the master of alchemy himself. It explains in great detail how to take some of the rarest and most powerful equipment of Adremesis to their full potential.
 Type: Key
 Price: 0G
 Consume: No
 Scope: None
 Occasion: Only from the Menu
+---
+Id 64: Soul Sliver
+Desc: A tiny, incomplete fragment of a soul. It is not able to create a life but still holds immense energy, and is the only thing able to heal a \T[State,59]Void Scar\T[].
+Type: Normal
+Price: 0G
+Consume: Yes
+Scope: One Ally
+Occasion: Always
+Effects and Traits: [["Remove State: ", "Void Scar", "100%"]]
+Ingredients: [["Raxorium Ore", 1], ["Spirit Essence", 4], ["Soul Orb", 1]]
+Used for making: ["Avaking Raxorium", "Soul Vigour Vial", "Soul Eviscerator"]
 ---
 Id 65: Light: How I was Blinded
 Desc: A book retelling the story of wizard who blinded himself when creating Light elemental magic.
@@ -714,7 +723,7 @@ Scope: None
 Occasion: Never
 Ingredients: [["Cotton", 2]]
 Purchasable from: ["TalburyMarket", "PeregrineSailorsStop"]
-Used for making: ["Bandages", "Hard Leather", "Bandana", "Silk Cloak", "Elemental Cloak", "Workman's Gloves", "Ascerothan Uniform"]
+Used for making: ["Blessed Abjugation", "Bandages", "Hard Leather", "Silk Cloak", "Elemental Cloak", "Workman's Gloves", "Ascerothan Uniform"]
 ---
 Id 71: Cotton
 Desc: Cotton wool, often used in insulation and padding. Useful in Alchemy.
@@ -739,14 +748,14 @@ Purchasable from: ["TalburyMarket", "DauvillierShop"]
 Used for making: ["Hunter's Bow", "Shortbow", "Anchor"]
 ---
 Id 73: Iron Ore
-Desc: Iron ore that can be extracted and refined into armour or weapons. Useful in Alchemy.
+Desc: A common and heavily used element that can be extracted and refined into nearly anything. Useful in Alchemy.
 Type: Normal
 Price: 88G
 Consume: No
 Scope: None
 Occasion: Never
 Dropped By: [["Mossy Bouldergeist", "13%"], ["Bouldergeist", "13%"], ["Rocklereige", "100%"]]
-Used for making: ["Hypersteel", "Hand Axe", "Spear", "Short Sword", "Knife", "Mace", "Terrahammer", "Anchor", "Ironbark Cudgel", "Boulder Bludgeoner", "Ascerothan Sabre", "Circlet", "Iron Plate", "Buckler", "Tectonic Platemail", "Earthwarden's Mantle", "Gaiashell Carapace", "Ascerothan Gauntlets"]
+Used for making: ["Hypersteel", "Hand Axe", "Spear", "Short Sword", "Knife", "Mace", "Terrahammer", "Anchor", "Boulder Bludgeoner", "Ascerothan Sabre", "Circlet", "Iron Plate", "Buckler", "Tectonic Platemail", "Earthwarden's Mantle", "Gaiashell Carapace", "Ascerothan Gauntlets"]
 ---
 Id 74: Silver Ore
 Desc: A rare ore of the shimmering silver. Useful in Alchemy.
@@ -756,7 +765,7 @@ Consume: No
 Scope: None
 Occasion: Never
 Dropped By: [["Amalgamation", "8%"], ["Mossy Bouldergeist", "7%"], ["Jagged Bouldergeist", "8%"], ["Rocklereige", "100%"]]
-Used for making: ["Hypersteel", "Windshear Crescent", "Prophet's Omen", "Candescent Cudgel", "Ascerothan Sabre", "Ascerothan Halberd", "Ascerothan Gauntlets", "King's Grace", "Riskmaster's Coin"]
+Used for making: ["Hypersteel", "Windshear Crescent", "Prophet's Omen", "Candescent Cudgel", "Ascerothan Sabre", "Ascerothan Halberd", "Aurum Earring", "Ascerothan Gauntlets", "King's Grace"]
 ---
 Id 75: Ghostfruit
 Desc: A rare fruit that resembles black apples, ghostfruit seem to lack a true physical form. Useful in Alchemy.
@@ -767,9 +776,9 @@ Scope: One Ally
 Occasion: Always
 Effects and Traits: [["Add State: ", "Hallucinating", "100%"]]
 Brewing effects: [Flavour, [["Treat: Hallucinating"], ["Treat: Hopeless"], ["Potency: +3"]]]
-Dropped By: [["Forest Custodian", "7%"], ["Stallion of Famine", "7%"], ["Steward of the Mantle", "10%"]]
+Dropped By: [["Forest Custodian", "7%"], ["Steward of the Mantle", "10%"]]
 Purchasable from: ["PeregrineSecretShop"]
-Used for making: ["Elixir", "Avaking Raxorium", "Ancient Sage's Water", "Soul Vigour Vial", "Prophet's Omen", "Spectre's Regret", "Chaos Doomplate", "Mind-Control Brace", "Avaking's Benevolence", "Consciousness Manipulator"]
+Used for making: ["Elixir", "Ancient Sage's Water", "Prophet's Omen", "Spectre's Regret", "Chaos Doomplate", "Mind-Control Brace", "Avaking's Benevolence", "Consciousness Manipulator"]
 ---
 Id 76: Ancient Sage's Water
 Desc: A vial of mystical water that restores all MP.
@@ -790,8 +799,8 @@ Price: 44G
 Consume: No
 Scope: None
 Occasion: Never
-Purchasable from: ["FortCharlie", "TalburyMarket", "FlowemShop", "MarrarockShop", "FortBarry", "Caravan park"]
-Used for making: ["Short Sword", "Adventurer's Garb", "Hard Leather", "Leather Bandana", "Blacksmith's Boots", "Workman's Gloves"]
+Purchasable from: ["FortCharlie", "TalburyMarket", "FlowemShop", "MarrarockShop", "FortBarry", "CaravanPark"]
+Used for making: ["Short Sword", "Adventurer's Garb", "Hard Leather", "Leather Bandana", "Workman's Gloves"]
 ---
 Id 78: Wood
 Desc: Some generic oak wood. Useful in Alchemy.
@@ -800,8 +809,8 @@ Price: 7G
 Consume: No
 Scope: None
 Occasion: Never
-Purchasable from: ["FortCharlie", "TalburyMarket", "FlowemShop", "DauvillierShop", "FortBarry", "Caravan park"]
-Used for making: ["Hand Axe", "Hunter's Bow", "Spear", "Shortbow", "Wood Staff", "Gnarled Smasher", "Buckler", "Ship Shield", "Oaken Vanguard", "Earthwarden's Mantle"]
+Purchasable from: ["FortCharlie", "TalburyMarket", "FlowemShop", "DauvillierShop", "FortBarry", "CaravanPark"]
+Used for making: ["Hand Axe", "Hunter's Bow", "Spear", "Shortbow", "Wood Staff", "Gnarled Smasher", "Buckler", "Ship Shield", "Earthwarden's Mantle"]
 ---
 Id 79: Fur
 Desc: A handful of thick fur. Useful in Alchemy.
@@ -810,7 +819,7 @@ Price: 12G
 Consume: No
 Scope: None
 Occasion: Never
-Dropped By: [["Rat", "5%"], ["Rabid Rat", "6%"]]
+Dropped By: [["Rat", "5%"], ["Rabid Rat", "6%"], ["Wolf", "17%"]]
 Purchasable from: ["TalburyMarket", "Anvil'sMarketInterior"]
 Used for making: ["Elemental Cloak", "Aurora Cloak", "Shimmerveil Shroud"]
 ---
@@ -836,13 +845,13 @@ Dropped By: [["Warding Bouldergeist", "10%"]]
 Used for making: ["Song of Return", "Hypersteel", "Terrahammer", "Bronze Plate"]
 ---
 Id 82: Artefact Shards
-Desc: \}Shards of ancient artefacts. Sort after by someone somewhere.
+Desc: Shards of ancient artefacts. Sort after by someone somewhere.
 Type: Key
 Price: 2500G
 Consume: No
 Scope: None
 Occasion: Never
-Used for making: ["Energy of Avaking", "Scourge of Maelsium", "Fury of Tempora", "Wake of Elazireth", "Blaze of Infermius", "Might of Zysargia", "Radiance of Justicium", "Beacon of Valour", "Ascerothan Sabre", "Ascerothan Halberd", "Ascerothan Uniform", "Ascerothan Gauntlets", "King's Grace", "Legend's Safeguard", "Diadem of the Past"]
+Used for making: ["Song of Return", "Energy of Avaking", "Scourge of Maelsium", "Fury of Tempora", "Wake of Elazireth", "Blaze of Infermius", "Might of Zysargia", "Radiance of Justicium", "Beacon of Valour", "Ascerothan Sabre", "Ascerothan Halberd", "Ascerothan Uniform", "Ascerothan Gauntlets", "King's Grace", "Legend's Safeguard", "Diadem of the Past"]
 ---
 Id 83: Avaking Essence
 Desc: Soul essence of the Dragon Lord of Souls, Avaking. Used to refine the Dragon Lord weapons.
@@ -907,8 +916,20 @@ Scope: None
 Occasion: Never
 Used for making: ["Elazireth Raxorium", "Wake of Elazireth"]
 ---
+Id 90: Chrysos Tear
+Desc: A single drop the opulent fluid that makes up the Golden Slimes. A highly sought after prize.
+Type: Normal
+Price: 5000G
+Consume: No
+Scope: None
+Occasion: Never
+Brewing effects: [Potent, [["Potency: -2.5"]]]
+Dropped By: [["Golden Sap", "10%"], ["Gilded Golem", "20%"], ["Aureate Manifestation", "50%"]]
+Purchasable from: ["Anvil'sMarketInterior"]
+Used for making: ["Aurum Falx", "Touch of Midas", "Aurum Earring", "Diadem of the Past", "Riskmaster's Coin", "Consciousness Manipulator"]
+---
 Id 91: Fish Oil Cream
-Desc: A viscous cream with various health benefits. Helps to clear blindness.
+Desc: A viscous cream with various health benefits. Helps to clear \T[State,2]Blindness\T[].
 Type: Normal
 Price: 43G
 Consume: Yes
@@ -919,19 +940,18 @@ Ingredients: [["Carp", 1], ["Hunter's Mushrooms", 1]]
 Purchasable from: ["PeregrineShop", "PeregrineSailorsStop", "PeregrineMarket/Shipyard", "DauvillierShop", "SlumberwoodShop"]
 ---
 Id 92: Srevena
-Desc: \}A very rare, large bioluminescent fruit found in caves. It seems unnatural, but its origins are utterly unknown. Recovers a massive portion of health and gives 10 PR.
+Desc: A large bioluminescent fruit found in caves. It seems unnatural, but its origins are utterly unknown. Recovers a massive portion of health and gives 10 PR.
 Type: Normal
 Price: 1000G
 Consume: Yes
 Scope: One Ally
 Occasion: Always
-Effects and Traits: [["Recover HP: ", "50%", ""], ["Gain PR: ", "1000%"]]
+Effects and Traits: [["Recover HP: ", "50%", ""], ["Gain PR: ", "10.0%"]]
 Brewing effects: [Flavour, [["Heal: 50"], ["PR: 10"], ["Potency: +4.5"]]]
-Dropped By: [["Ravenous Mawchid", "9%"], ["Botyranny", "10%"]]
-Used for making: ["Song of Return"]
+Dropped By: [["Ravenous Mawchid", "4%"], ["Botyranny", "10%"]]
 ---
 Id 93: Snake Fang
-Desc: The large fang of a snake. Useful in Alchemy.
+Desc: The large fang of a venomous snake. Useful in Alchemy.
 Type: Normal
 Price: 29G
 Consume: No
@@ -939,42 +959,10 @@ Scope: None
 Occasion: Never
 Dropped By: [["Large Snake", "10%"], ["Toxic Snake", "9%"], ["Pit Viper", "10%"]]
 Purchasable from: ["Anvil'sMarketInterior"]
-Used for making: ["Snake's Vengeance"]
----
-Id 94: Xavier Portrait
-Desc: A portrait of Xavier done by Hero Forge.
-Type: Key
-Price: 0G
-Consume: No
-Scope: None
-Occasion: Only from the Menu
----
-Id 95: Alric Portrait
-Desc: A portrait of Alric done by Hero Forge.
-Type: Key
-Price: 0G
-Consume: No
-Scope: None
-Occasion: Only from the Menu
----
-Id 96: Thaedrin Portrait
-Desc: A portrait of Thaedrin done by Hero Forge.
-Type: Key
-Price: 0G
-Consume: No
-Scope: None
-Occasion: Only from the Menu
----
-Id 97: Droconos Portrait
-Desc: A portrait of Droconos done by Hero Forge.
-Type: Key
-Price: 0G
-Consume: No
-Scope: None
-Occasion: Only from the Menu
+Used for making: ["Ashvine Coil", "Snake's Vengeance"]
 ---
 Id 98: Monster Repellant
-Desc: \}A jar of a viscous black fluid that seems to have the effect of repelling wild monsters for a time. Smells faintly of liquorice.
+Desc: A jar of a viscous black fluid that seems to have the effect of repelling wild monsters for a time. Smells faintly of liquorice.
 Type: Normal
 Price: 200G
 Consume: Yes
@@ -991,19 +979,11 @@ Price: 600G
 Consume: Yes
 Scope: One Ally
 Occasion: Always
-Effects and Traits: [["Recover MP: ", "10%", ""], ["Gain PR: ", "1000%"]]
+Effects and Traits: [["Recover MP: ", "10%", ""], ["Gain PR: ", "10.0%"]]
 Brewing effects: [Flavour, [["PR: 12"], ["Restore: 6"], ["Potency: -2.5"]]]
 Dropped By: [["Garuda", "9%"]]
 Purchasable from: ["StremleyShop"]
 Used for making: ["Soul Vigour Vial", "Cloak of Roaming Winds", "Radiant Sentinel"]
----
-Id 100: Premium Birdfeed
-Desc: \}Exceptionally high quality birdfeed that magically seems to be liked by every bird that has it. Give it to your bird to make it fly better.
-Type: Key
-Price: 0G
-Consume: No
-Scope: None
-Occasion: Never
 ---
 Id 102: Conch Shell
 Desc: Some say that if you set the shell to your ear, you can hear the distant sound of the shipmaster yelling "Ahoy!"...
@@ -1013,7 +993,7 @@ Consume: No
 Scope: None
 Occasion: Only from the Menu
 Purchasable from: ["PeregrineSailorsStop", "DauvillierShop"]
-Used for making: ["Sealord's Bane", "Trident", "Shellmet", "Floodgate Shield", "Ship Shield", "Oceanic Master's Aegis"]
+Used for making: ["Trident", "Floodgate Shield", "Ship Shield", "Oceanic Master's Aegis"]
 ---
 Id 103: Seaweed
 Desc: Slimy, icky seaweed. Useful in alchemy.
@@ -1036,7 +1016,7 @@ Scope: None
 Occasion: Never
 Dropped By: [["Abyssal Coraljaws", "10%"]]
 Purchasable from: ["PeregrineSailorsStop", "DauvillierShop"]
-Used for making: ["Sealord's Bane", "Oceanic Master's Aegis", "Torrential Vanguard"]
+Used for making: ["Oceanic Master's Aegis", "Torrential Vanguard"]
 ---
 Id 106: Sausage Roll
 Desc: Greg's specialty. Recovers some HP.
@@ -1059,7 +1039,7 @@ Effects and Traits: [["Recover HP: ", "9%", "+200"]]
 Purchasable from: ["PeregrInn", "TalburyMarket", "TheDivingFalconF1", "PeregrineMarket/Shipyard", "IfradShop", "Anvil'sMarketInterior", "FortBarry", "Pub/BreweryGF"]
 ---
 Id 108: Custard Tart
-Desc: A slice of a tart filled with a thick custard.
+Desc: A warm tart filled with a thick custard and a sugar dusting. Recovers some HP.
 Type: Normal
 Price: 46G
 Consume: Yes
@@ -1091,15 +1071,15 @@ Purchasable from: ["PeregrineSecretShop"]
 Used for making: ["Soul Vigour Vial", "Song of Return", "Blessed Abjugation", "Whisperweave Vestment", "Shimmerveil Shroud"]
 ---
 Id 111: Soul Vigour Vial
-Desc: \}A mystical concoction of extremely rare ingredients that rapidly accelerates the Soul's growth. Instantly levels up a character once.
+Desc: A mystical concoction of extremely rare ingredients that rapidly accelerates the Soul's growth. Instantly levels up a character once.
 Type: Normal
 Price: 10000G
 Consume: Yes
 Scope: None
 Occasion: Only from the Menu
 Brewing effects: [Flavour, [["Level: 1"], ["Potency: -4"]]]
-Ingredients: [["Bottled Song", 2], ["Ghostfruit", 2], ["Ancient Sage's Water", 3], ["Flare Feather", 1], ["Apple Juice", 1]]
-Dropped By: [["Stygian Ichor", "5%"], ["William", "50%"], ["Harrison", "50%"]]
+Ingredients: [["Bottled Song", 2], ["Soul Sliver", 1], ["Ancient Sage's Water", 2], ["Flare Feather", 1], ["Apple Juice", 1]]
+Dropped By: [["Stygian Ichor", "4%"], ["William", "50%"], ["Harrison", "50%"]]
 Used for making: ["Energy of Avaking", "Scourge of Maelsium", "Fury of Tempora", "Wake of Elazireth", "Blaze of Infermius", "Might of Zysargia", "Radiance of Justicium", "Zysargia's Ward", "Tempora's Echo", "Maelsium's Reckoning", "Justicium's Blessing", "Infermius' Pyre", "Avaking's Benevolence", "Elazireth's Current"]
 ---
 Id 112: Song of Return
@@ -1109,7 +1089,7 @@ Price: 900G
 Consume: No
 Scope: None
 Occasion: Never
-Ingredients: [["Bottled Song", 1], ["Srevena", 1], ["Tin Ore", 2]]
+Ingredients: [["Bottled Song", 1], ["Artefact Shards", 1], ["Tin Ore", 2]]
 ---
 Id 113: Tea Leaves
 Desc: Tea leaves from somewhere exotic. Best consumed in hot water while standing in a tea-pose.
@@ -1161,7 +1141,7 @@ Purchasable from: ["TheDivingFalconF1", "Anvil'sMarketInterior", "Pub/BreweryGF"
 Used for making: ["Ardent Raptor", "Smouldering Lavaplate"]
 ---
 Id 117: Scorchlog
-Desc: \}The rare scorchlog burns very easily, even when wet, and so is the preferable material to make firewood out of. Useful in Alchemy.
+Desc: The rare scorchlog burns very easily, even when wet, and so is the preferable material to make firewood out of. Useful in Alchemy.
 Type: Normal
 Price: 55G
 Consume: No
@@ -1172,7 +1152,7 @@ Purchasable from: ["TalburyMarket"]
 Used for making: ["Blazing Beverage", "Igneous Bulwark"]
 ---
 Id 118: Storage Ticket
-Desc: \}A ticket that denotes what and where your equipment is. Must be given to the bouncer when leaving the Oak and Antler to have your equipment returned.
+Desc: A ticket that denotes what and where your equipment is. Must be given to the bouncer when leaving the Oak and Antler to have your equipment returned.
 Type: Key
 Price: 0G
 Consume: No
@@ -1210,7 +1190,7 @@ Effects and Traits: [["Recover HP: ", "16%", ""]]
 Purchasable from: ["TheDivingFalconF1", "Anvil'sMarketInterior", "DauvillierShop", "DauvillierOldGarrison"]
 ---
 Id 122: Midnight Whisky
-Desc: \}One of many alcohols to come from Slumberwood, this whisky is renowned for being seriously strong. It's named as such for its pitch-black colouration.
+Desc: One of many alcohols to come from Slumberwood, this whisky is renowned for being seriously strong. It's named as such for its pitch-black colouration.
 Type: Normal
 Price: 62G
 Consume: Yes
@@ -1220,7 +1200,7 @@ Effects and Traits: [["Recover HP: ", "10%", ""]]
 Purchasable from: ["TheDivingFalconF1", "IfradPub", "Anvil'sMarketInterior", "MarrarockPub", "DauvillierShop", "FortBarry", "StremleyInnPub", "StremleyShop", "Pub/BreweryGF", "Pub/BreweryStage", "DauvillierOldGarrison"]
 ---
 Id 123: Amber Liqueur
-Desc: \}An alcohol from Slumberwood made from combining brandy with wild berries and tree sap. The pride and joy of Slumberwoodan breweries. Restores a good amount of HP.
+Desc: An alcohol from Slumberwood made from combining brandy with wild berries and tree sap. The pride and joy of Slumberwoodan breweries. Restores a good amount of HP.
 Type: Normal
 Price: 76G
 Consume: Yes
@@ -1240,7 +1220,7 @@ Effects and Traits: [["Recover HP: ", "5%", ""]]
 Purchasable from: ["TheDivingFalconF1", "IfradPub", "MarrarockPub", "StremleyInnPub", "StremleyShop", "Pub/BreweryGF", "Pub/BreweryStage", "DauvillierOldGarrison"]
 ---
 Id 125: Beer Bread
-Desc: \}If you thought Slumberwood couldn't become any more alcoholic, they made bread using beer. Restores some HP and PR.
+Desc: If you thought Slumberwood couldn't become any more alcoholic, they made bread using beer. Restores some HP and PR.
 Type: Normal
 Price: 31G
 Consume: Yes
@@ -1286,7 +1266,7 @@ Scope: None
 Occasion: Never
 Brewing effects: [Flavour, [["Level: 0.5"], ["Potency: -3"]]]
 Dropped By: [["Blooming Hunger", "7%"], ["Botyranny", "9%"], ["Zysargia", "100%"], ["Manticore", "100%"]]
-Used for making: ["Zysargia Raxorium", "Flow Conduit", "Forest Catalyst", "Nature's Behest", "Gnarled Smasher", "Oaken Vanguard", "Deciduous Mantle", "Verdant Leafshroud", "Lifevine Striders", "Woodhammer Paragon O", "Exemplary Woodhammer Paragon O", "Woodhammer Paragon D", "Exemplary Woodhammer Paragon D", "Symbol Breaker Disc: Nature", "Zysargia's Ward"]
+Used for making: ["Zysargia Raxorium", "Flow Conduit", "Forest Catalyst", "Ashvine Coil", "Nature's Behest", "Gnarled Smasher", "Deciduous Mantle", "Lifevine Striders", "Woodhammer Paragon O", "Exemplary Woodhammer Paragon O", "Woodhammer Paragon D", "Exemplary Woodhammer Paragon D", "Symbol Breaker Disc: Nature", "Zysargia's Ward"]
 ---
 Id 130: Winter's Heart
 Desc: A gemstone that mixed with ice crystals to form this gorgeous reminder of winter's beauty. Useful in alchemy.
@@ -1295,7 +1275,7 @@ Price: 1500G
 Consume: No
 Scope: None
 Occasion: Never
-Dropped By: [["Behemoth", "100%"], ["Titan of Black Ice", "7%"]]
+Dropped By: [["Behemoth", "100%"], ["Titan of Black Ice", "8%"]]
 Used for making: ["Elazireth Raxorium", "Flow Conduit", "Icicle Catalyst", "Cold Shoulder", "Scythe of Hoarfrost", "Frosted Scale Mail", "Aurora Cloak", "Fangfrost Paragon O", "Exemplary Fangfrost Paragon O", "Fangfrost Paragon D", "Exemplary Fangfrost Paragon D", "Symbol Breaker Disc: Ice", "Elazireth's Current", "Shimmerveil Shroud"]
 ---
 Id 131: Tome of Permafrost
@@ -1314,7 +1294,7 @@ Consume: No
 Scope: None
 Occasion: Never
 Brewing effects: [Flavour, [["Treat: Burn"], ["Potency: -1.5"]]]
-Dropped By: [["Titan of Black Ice", "8%"]]
+Dropped By: [["Titan of Black Ice", "13%"]]
 Purchasable from: ["Anvil'sMarketInterior"]
 Used for making: ["Hypersteel", "Frosted Scale Mail", "Aurora Cloak"]
 ---
@@ -1361,10 +1341,10 @@ Scope: None
 Occasion: Never
 Ingredients: [["Crystalised Flame", 1], ["Dylorien", 1], ["Winter's Heart", 1], ["Tears of Cedarus", 1], ["Lustred Sundial", 1], ["Thundrite", 1], ["Oil of Ill-Intent", 1], ["Wind's Wing", 1], ["Fallen Star", 1]]
 Dropped By: [["William", "100%"], ["Baleful Volwrath", "3%"]]
-Used for making: ["Contaminated Conduit", "Flame Catalyst", "Icicle Catalyst", "Tempest Catalyst", "Ocean Catalyst", "Mountain Catalyst", "Sky Catalyst", "Astral Catalyst", "Night Catalyst", "Forest Catalyst", "Energy of Avaking", "Scourge of Maelsium", "Fury of Tempora", "Wake of Elazireth", "Blaze of Infermius", "Might of Zysargia", "Radiance of Justicium", "Soul Eviscerator", "Elemental Cloak", "Flow Amplifier", "Zysargia's Ward", "Tempora's Echo", "Maelsium's Reckoning", "Justicium's Blessing", "Infermius' Pyre", "Avaking's Benevolence", "Elazireth's Current"]
+Used for making: ["Contaminated Conduit", "Flame Catalyst", "Icicle Catalyst", "Tempest Catalyst", "Ocean Catalyst", "Mountain Catalyst", "Sky Catalyst", "Astral Catalyst", "Night Catalyst", "Forest Catalyst", "Energy of Avaking", "Scourge of Maelsium", "Fury of Tempora", "Wake of Elazireth", "Blaze of Infermius", "Might of Zysargia", "Radiance of Justicium", "Soul Eviscerator", "Elemental Cloak", "Chromatic Crest", "Flow Amplifier", "Zysargia's Ward", "Tempora's Echo", "Maelsium's Reckoning", "Justicium's Blessing", "Infermius' Pyre", "Avaking's Benevolence", "Elazireth's Current"]
 ---
 Id 138: Ironbark
-Desc: \}A rare species of wood that only grows on mountainsides due to the surpluss of iron in the stone. The leaves of the tree are a remarkable reddish colour. Useful in alchemy.
+Desc: A rare species of wood that only grows on mountainsides due to the surpluss of iron in the stone. The leaves of the tree are a remarkable reddish colour. Useful in alchemy.
 Type: Normal
 Price: 50G
 Consume: No
@@ -1372,7 +1352,7 @@ Scope: None
 Occasion: Never
 Dropped By: [["Steward of the Mantle", "8%"]]
 Purchasable from: ["Anvil'sMarketInterior", "MarrarockShop"]
-Used for making: ["Soulcleave Sabre", "Soulcleave Reaper", "Ironbark Cudgel", "Ironbark Blade", "Forest Thomper", "Soulspite Longbow", "Lifevine Striders", "Ironbark Shield", "Ironbark Shell", "Ferrous Hardhat"]
+Used for making: ["Soulcleave Sabre", "Soulcleave Reaper", "Soulspite Longbow", "Lifevine Striders"]
 ---
 Id 139: Tears of Cedarus
 Desc: A vial of water from a stream hidden deep in Slumberwood, once blessed by the Ancient Sage Cedarus. Useful in alchemy.
@@ -1392,7 +1372,7 @@ Price: 1500G
 Consume: No
 Scope: None
 Occasion: Never
-Dropped By: [["Benevolent Manticore", "100%"], ["Angel", "7%"]]
+Dropped By: [["Benevolent Manticore", "100%"], ["Angel", "8%"]]
 Used for making: ["Justicium Raxorium", "Flow Conduit", "Blessed Abjugation", "Astral Catalyst", "Precursor of Virtue", "Hammer of Justice", "Hallowed Battlegear", "Radiant Sentinel", "Solar Majesty's Regalia", "Smitecaster Paragon O", "Exemplary Smitecaster Paragon O", "Smitecaster Paragon D", "Exemplary Smitecaster Paragon D", "Symbol Breaker Disc: Light", "Justicium's Blessing", "Raiment of the Sunborn", "Resplendant Seraph"]
 ---
 Id 141: Thundrite
@@ -1402,22 +1382,22 @@ Price: 1500G
 Consume: No
 Scope: None
 Occasion: Never
-Dropped By: [["Stormbringer Cerberus", "100%"], ["Tempest Titan", "7%"]]
+Dropped By: [["Stormbringer Cerberus", "100%"], ["Tempest Titan", "8%"]]
 Used for making: ["Tempora Raxorium", "Flow Conduit", "Tempest Catalyst", "Thunder Rod", "Thundershock Stormguard", "Storm Summoner's Garb", "Tempest Surgemail", "Eye of the Storm", "Tempest Evoker's Robes", "Thunderfury Paragon O", "Exemplary Thunderfury Paragon O", "Thunderfury Paragon D", "Exemplary Thunderfury Paragon D", "Symbol Breaker Disc: Storm", "Tempora's Echo"]
 ---
 Id 142: Oil of Ill-Intent
-Desc: \}This mysterious fluid naturally found only on Devil's Eye Land that silently corrupts everything around it. Useful in alchemy.
+Desc: A mysterious fluid naturally found only on Devil's Eye Land that silently corrupts everything around it. Useful in alchemy.
 Type: Normal
 Price: 1500G
 Consume: No
 Scope: None
 Occasion: Never
 Brewing effects: [Potent, [["Potency: -3.5"]]]
-Dropped By: [["Shadow Creature", "8%"], ["Shadow Wraith", "10%"], ["Maelstrom Cerberus", "100%"], ["Stallion of Plague", "7%"], ["Shadow Revenant", "13%"]]
+Dropped By: [["Shadow Creature", "8%"], ["Shadow Wraith", "10%"], ["Maelstrom Cerberus", "100%"], ["Stallion of Plague", "8%"], ["Shadow Revenant", "13%"]]
 Used for making: ["Maelsium Raxorium", "Flow Conduit", "Night Catalyst", "Dread Scythe", "Harbinger of Sin", "Phantom Shadowmail", "Midnight Shroud", "Chaos Doomplate", "Blightsludge Husk", "Darkstrike Paragon O", "Exemplary Darkstrike Paragon O", "Darkstrike Paragon D", "Exemplary Darkstrike Paragon D", "Symbol Breaker Disc: Dark", "Maelsium's Reckoning"]
 ---
 Id 143: Wind's Wing
-Desc: A very strange feather that doesn't come from any known species of bird, yet is still found randomly. Useful in alchemy.
+Desc: A strange feather that doesn't come from any known species of bird, yet is found randomly. Useful in alchemy.
 Type: Normal
 Price: 1500G
 Consume: No
@@ -1433,11 +1413,11 @@ Price: 1500G
 Consume: No
 Scope: None
 Occasion: Never
-Dropped By: [["Zysargia", "100%"], ["Boulder Behemoth", "100%"], ["Grave Defiler", "7%"]]
+Dropped By: [["Zysargia", "100%"], ["Boulder Behemoth", "100%"], ["Grave Defiler", "8%"]]
 Used for making: ["Zysargia Raxorium", "Flow Conduit", "Mountain Catalyst", "Terrahammer", "Stone Launcher", "Boulder Bludgeoner", "Tectonic Platemail", "Earthwarden's Mantle", "Earthquake Paragon O", "Exemplary Earthquake Paragon O", "Earthquake Paragon D", "Exemplary Earthquake Paragon D", "Symbol Breaker Disc: Earth", "Zysargia's Ward"]
 ---
 Id 145: Void Residue
-Desc: \}A small sample of Void energy left behind by a defeated Void creature. Useful in Alchemy, but use it quickly; Void energy decays!
+Desc: A small sample of Void energy left behind by a defeated Void creature. Useful in Alchemy, but use it quickly; Void energy decays!
 Type: Normal
 Price: 0G
 Consume: No
@@ -1448,7 +1428,7 @@ Dropped By: [["Void Marshal", "25%"], ["Void Wraith", "25%"], ["Void Leviathan",
 Used for making: ["Contaminated Conduit", "Voidgloom Reaper", "Voidfang Piercer", "Void's Eclipse", "Void Weaver's Loom", "Void-Wreathed Carapace", "Void-Wreathed Cloak", "Abyssal Voidguard", "Grasp of the Void", "Void Mistward", "Void-Breather's Cage", "Void Steppers", "Voidsoul Paragon"]
 ---
 Id 146: Omnium
-Desc: \}A mineral that requires so much pressure to form that it can only be found in minuscule amounts in the darkest depths of the world. Useful in alchemy.
+Desc: A mineral that requires so much pressure to form that it can only be found in minuscule amounts in the darkest depths of the world. Useful in alchemy.
 Type: Normal
 Price: 3000G
 Consume: No
@@ -1467,7 +1447,7 @@ Occasion: Only from the Menu
 Purchasable from: ["PeregrinePortAlley"]
 ---
 Id 149: Contaminated Conduit
-Desc: \}A Flow Conduit that was corrupted by pure Void energy. At every moment, you feel its malicious pull on your Soul. Useful in Alchemy.
+Desc: A Flow Conduit that was corrupted by pure Void energy. At every moment, you feel its malicious pull on your Soul. Useful in Alchemy.
 Type: Normal
 Price: 0G
 Consume: No
@@ -1518,14 +1498,14 @@ Scope: None
 Occasion: Only from the Menu
 ---
 Id 155: Blessed Abjugation
-Desc: A flask of holy water mixed with blessed fabric. Frees someone of their horrific afflictions and cures them of all curses.
+Desc: A flask containing blessed fabric submerged in holy water. Frees someone of afflictions and cures them of all curses.
 Type: Normal
 Price: 2300G
 Consume: Yes
 Scope: One Ally
 Occasion: Always
 Effects and Traits: [["Remove State: ", "Curse of the Doomed", "100%"], ["Remove State: ", "Curse of the Debilitated", "100%"], ["Remove State: ", "Curse of the Feeble", "100%"], ["Remove State: ", "Curse of the Laggard", "100%"], ["Remove State: ", "Curse of the Soulless", "100%"]]
-Ingredients: [["Tears of Cedarus", 1], ["Lustred Sundial", 2], ["Sage's Water", 2], ["Bottled Song", 1]]
+Ingredients: [["Tears of Cedarus", 1], ["Lustred Sundial", 2], ["Sage's Water", 2], ["Bottled Song", 1], ["Fabric", 2]]
 Used for making: ["Precursor of Virtue", "Hammer of Justice"]
 ---
 Id 156: Abbysal Fluid
@@ -1573,7 +1553,7 @@ Scope: None
 Occasion: Only from the Menu
 Purchasable from: ["Anvil'sMarketInterior"]
 ---
-Id 162: TheFourKingdoms:Where'dTheyGo?
+Id 162: The Four Kingdoms
 Desc: A book explaining the histories of the four kingdoms of Adremesis: Barrodor, Asceroth, Excellion, and Nobolia.
 Type: Key
 Price: 92G
@@ -1592,27 +1572,18 @@ Scope: None
 Occasion: Only from the Menu
 Purchasable from: ["Anvil'sMarketInterior"]
 ---
-Id 164: Ironbark Impedimenta
-Desc: \}Ironbark is a a type of tree found solely in the Sagely Grounds' western mountains, and this book details how to properly use it.
-Type: Key
-Price: 2000G
-Consume: No
-Scope: None
-Occasion: Only from the Menu
-Purchasable from: ["Anvil'sMarketInterior"]
----
 Id 165: Hypersteel
-Desc: \}An alloy made by magically combining steel with solid ice. The result is a nigh indestructable metal that is the pride and joy of Marrarockan blacksmiths.
+Desc: An alloy made by magically combining steel with solid ice. The result is a nigh indestructable metal that is the pride and joy of Marrarockan blacksmiths.
 Type: Normal
 Price: 2500G
 Consume: No
 Scope: None
 Occasion: Never
 Ingredients: [["Iron Ore", 5], ["Copper Ore", 2], ["Tin Ore", 1], ["Silver Ore", 1], ["Powder Snow", 3], ["Unmelting Ice", 1]]
-Used for making: ["Windshear Crescent", "Prophet's Omen", "Soulcleave Sabre", "Beacon of Valour", "Precursor of Virtue", "Harbinger of Sin", "Legend's Safeguard", "Diadem of the Past", "Prismatic Morphguard", "Resplendant Seraph", "Consciousness Manipulator"]
+Used for making: ["Windshear Crescent", "Prophet's Omen", "Soulcleave Sabre", "Beacon of Valour", "Precursor of Virtue", "Harbinger of Sin", "Boulder Bludgeoner", "Touch of Midas", "Legend's Safeguard", "Diadem of the Past", "Prismatic Morphguard", "Resplendant Seraph", "Consciousness Manipulator"]
 ---
 Id 166: Cold Steel Lager
-Desc: \}A very old Marrarockan recipe using cheap and readily available ingredients. Was once the only affordable drink for miners, but is now considered tradition.
+Desc: A very old Marrarockan recipe using cheap and readily available ingredients. Was once the only affordable drink for miners, but is now considered tradition.
 Type: Normal
 Price: 67G
 Consume: Yes
@@ -1786,7 +1757,7 @@ Occasion: Never
 Purchasable from: ["Blacksmith&MiningShop"]
 ---
 Id 184: Guide To Restoration
-Desc: \}A book, apparently written by Mister Bones, that is covered in dirt and dust that explains the delicate process of restoring relics of the past to the modern age.
+Desc: A book, apparently written by Mister Bones, that is covered in dirt and dust that explains the delicate process of restoring relics of the past to the modern age.
 Type: Key
 Price: 10000G
 Consume: No
@@ -1805,7 +1776,7 @@ Purchasable from: ["Bill'sBlacksmith"]
 Used for making: ["Symbol Breaker Disc: Fire", "Symbol Breaker Disc: Ice", "Symbol Breaker Disc: Storm", "Symbol Breaker Disc: Water", "Symbol Breaker Disc: Earth", "Symbol Breaker Disc: Air", "Symbol Breaker Disc: Light", "Symbol Breaker Disc: Dark", "Symbol Breaker Disc: Nature"]
 ---
 Id 186: Mister Bones' Companion
-Desc: \}A golden medallion from the one and only Mister Bones. A token of thanks and a symbol of your friendship. It seems to increase the rarity of unearthed treasures.
+Desc: A golden medallion from the one and only Mister Bones. A token of thanks and a symbol of your friendship. It seems to increase the rarity of unearthed treasures.
 Type: Key
 Price: 0G
 Consume: No
@@ -1839,7 +1810,7 @@ Scope: None
 Occasion: Only from the Menu
 ---
 Id 190: Support Brace
-Desc: \}A piece of Marrarockan ingenuity, this brace can instantly lock into place to support the stone above miners. Automatically spent to reduce the impact of cave-ins.
+Desc: A piece of Marrarockan ingenuity, this brace can instantly lock into place to support the stone above miners. Automatically spent to reduce the impact of cave-ins.
 Type: Key
 Price: 2500G
 Consume: No
@@ -1848,7 +1819,7 @@ Occasion: Never
 Purchasable from: ["Blacksmith&MiningShop"]
 ---
 Id 191: Blasting Powder
-Desc: \}A highly explosive material that can instantly clear a portion of rock, including tough bedrock. Can be spent to bypass bedrock without spending PS.
+Desc: A highly explosive material that can instantly clear a portion of rock, including tough bedrock. Can be spent to bypass bedrock without spending PS.
 Type: Key
 Price: 1800G
 Consume: No
@@ -1857,7 +1828,7 @@ Occasion: Never
 Purchasable from: ["Blacksmith&MiningShop"]
 ---
 Id 192: Geological Survey Data
-Desc: \}Marrarockan geologists are constantly hard at work to determine the best spots to mine. Increases the chance of finding ores, consumed when leaving.
+Desc: Marrarockan geologists are constantly hard at work to determine the best spots to mine. Increases the chance of finding ores, consumed when leaving.
 Type: Key
 Price: 2500G
 Consume: No
@@ -1865,32 +1836,8 @@ Scope: None
 Occasion: Never
 Purchasable from: ["Blacksmith&MiningShop"]
 ---
-Id 193: Harvest Basket
-Desc: \}A basket that increases the amount of items you can carry when scavenging. They're somewhat poor quality though, so may break after travelling.
-Type: Key
-Price: 1000G
-Consume: No
-Scope: None
-Occasion: Never
----
-Id 194: Emwoodian Apples
-Desc: \}A whole crate of delicious, juicy, and rich Emwoodian apples. They're favourite food of any equine. Having some on you slows down the exhaustion rate of your horses.
-Type: Key
-Price: 2000G
-Consume: No
-Scope: None
-Occasion: Never
----
-Id 195: Hired Escort Ticket
-Desc: \}A ticket that denotes you have purchased muscle to help escort your party when fast travelling. Heavily reduces the chance for monsters.
-Type: Key
-Price: 3600G
-Consume: No
-Scope: None
-Occasion: Never
----
 Id 196: Archaeological Survey Data
-Desc: \}Archaeologists are highly interested in the rich history that lie in wait deep in the mountains. Increases the chance of finding treasures, consumed when leaving.
+Desc: Archaeologists are highly interested in the rich history that lie in wait deep in the mountains. Increases the chance of finding treasures, consumed when leaving.
 Type: Key
 Price: 3000G
 Consume: No
@@ -1899,7 +1846,7 @@ Occasion: Never
 Purchasable from: ["Blacksmith&MiningShop"]
 ---
 Id 211: Distance Doug's Pride
-Desc: \}A golden medallion from the legendary miner, Distance Doug. A token of how impressed he is of your mining skills. It seems to increase the rarity of unearthed ores.
+Desc: A golden medallion from the legendary miner, Distance Doug. A token of how impressed he is of your mining skills. It seems to increase the rarity of unearthed ores.
 Type: Key
 Price: 0G
 Consume: No
@@ -1907,7 +1854,7 @@ Scope: None
 Occasion: Never
 ---
 Id 212: Adronica's Legend
-Desc: \}A golden medallion from Adronica, beholder of Inferno Tower. A token of your mythical combat ability, to claim victory from the jaws of the Void. It seems to do something.
+Desc: A golden medallion from Adronica, beholder of Inferno Tower. A token of your mythical combat ability, to claim victory from the jaws of the Void. It seems to do something.
 Type: Key
 Price: 0G
 Consume: No
@@ -1915,7 +1862,7 @@ Scope: None
 Occasion: Never
 ---
 Id 213: Flyer's Grace
-Desc: \}A golden medallion from the Talbrian Flyer's Association. A token of your prowess (or...luck) to often bet on the right bird. It seems to double your earned Wing Tokens.
+Desc: A golden medallion from the Talbrian Flyer's Association. A token of your prowess (or...luck) to often bet on the right bird. It seems to double your earned Wing Tokens.
 Type: Key
 Price: 0G
 Consume: No
@@ -1923,7 +1870,7 @@ Scope: None
 Occasion: Never
 ---
 Id 214: Brewmistress' Pinnacle
-Desc: \}A golden medallion from the Brewmistress of the Oak and Antler. A token of your ability to brew highly popular beverages. You no longer need to bring your own ingredients for brewing.
+Desc: A golden medallion from the Brewmistress of the Oak and Antler. A token of your ability to brew highly popular beverages. You no longer need to bring your own ingredients for brewing.
 Type: Key
 Price: 0G
 Consume: No
@@ -1931,7 +1878,7 @@ Scope: None
 Occasion: Never
 ---
 Id 215: Al Chemy's Expert
-Desc: \}A golden medallion from Al Chemy. A token of your determination to complete the recipe book. You produce two copies of every item you alchemise.
+Desc: A golden medallion from Al Chemy. A token of your determination to complete the recipe book. You produce two copies of every item you alchemise.
 Type: Key
 Price: 0G
 Consume: No
@@ -1939,7 +1886,7 @@ Scope: None
 Occasion: Never
 ---
 Id 216: Faunal Survey Data
-Desc: \}A detailed examination into known areas where certain creatures tend to reside. Increases the chance of finding monster dens, consumed when leaving.
+Desc: A detailed examination into known areas where certain creatures tend to reside. Increases the chance of finding monster dens, consumed when leaving.
 Type: Key
 Price: 3500G
 Consume: No

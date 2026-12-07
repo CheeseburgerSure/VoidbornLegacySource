@@ -2,22 +2,22 @@ Id 1: Blue Slime
 Description: A blob of amorphous slime that gained sentience.
 HP: 120
 MP: 0
-Attack: 25
+Attack: 35
 Defence: 8
 Magical Attack: 8
 Magical Defence: 2
 Agility: 10
 Luck: 10
 Experience: 14
-Gold: 19
-Loot: [["Slimedrop", "17%"]]
+Gold: 20
+Loot: [["Slimedrop", "20%"]]
 Findable in: ["Southern Featherlands", "Photrin's Forest", "Northern Featherlands"]
 ---
 Id 2: Bat
 Description: A common bat. They generally lurk in dark places.
 HP: 130
 MP: 0
-Attack: 29
+Attack: 39
 Defence: 10
 Magical Attack: 9
 Magical Defence: 3
@@ -25,29 +25,29 @@ Agility: 12
 Luck: 12
 Experience: 15
 Gold: 20
-Loot: [["Bat Wings", "14%"]]
+Loot: [["Bat Wings", "20%"]]
 Findable in: ["Ancient Library", "AncientLibraryR2"]
 ---
 Id 3: Hornet
 Description: A hornet that grow to its size by sheer will and determination.
 HP: 175
 MP: 0
-Attack: 28
+Attack: 37
 Defence: 11
 Magical Attack: 12
 Magical Defence: 4
 Agility: 25
 Luck: 16
 Experience: 20
-Gold: 25
-Loot: [["Hornet Venom", "14%"]]
+Gold: 27
+Loot: [["Hornet Venom", "20%"]]
 Findable in: ["Southern Featherlands", "Photrin's Forest", "Northern Featherlands"]
 ---
 Id 4: Spider
 Description: These particularly large spiders are seldom found near human settlements. It seems they're rather afraid of people.
 HP: 300
 MP: 0
-Attack: 29
+Attack: 39
 Defence: 13
 Magical Attack: 14
 Magical Defence: 14
@@ -55,17 +55,17 @@ Agility: 34
 Luck: 18
 Experience: 33
 Gold: 41
-Loot: [["Spider Silk", "13%"]]
+Loot: [["Spider Silk", "14%"]]
 Findable in: ["Ancient Library", "AncientLibraryR2", "The Dark Beneath"]
 ---
 Id 5: Rat
 Description: A feral rat. They always come in large groups.
 HP: 80
 MP: 0
-Attack: 14
+Attack: 24
 Defence: 7
 Magical Attack: 1
-Magical Defence: 2
+Magical Defence: 1
 Agility: 22
 Luck: 25
 Experience: 9
@@ -77,9 +77,9 @@ Id 6: Wisp
 Description: A wisp of soul energy left behind when the soul wasn't prepared to return to the sky.
 HP: 300
 MP: 60
-Attack: 19
+Attack: 24
 Defence: 44
-Magical Attack: 28
+Magical Attack: 38
 Magical Defence: 15
 Agility: 24
 Luck: 24
@@ -92,7 +92,7 @@ Id 7: Large Snake
 Description: As the name implies, it is a large snake.
 HP: 540
 MP: 0
-Attack: 38
+Attack: 48
 Defence: 26
 Magical Attack: 20
 Magical Defence: 19
@@ -129,14 +129,14 @@ Agility: 50
 Luck: 65
 Experience: 253
 Gold: 283
-Loot: [["Spirit Essence", "8%"]]
+Loot: [["Spirit Essence", "10%"]]
 Findable in: ["Asceroth", "AscerothCityCentre", "AscerothPalaceGrounds"]
 ---
 Id 10: Man-Eating Plant
 Description: This famished flower got its name when a research trio became a research duo.
 HP: 1400
 MP: 0
-Attack: 102
+Attack: 112
 Defence: 29
 Magical Attack: 40
 Magical Defence: 41
@@ -151,7 +151,7 @@ Id 11: Blooming Hunger
 Description: A species of voracious flora that has no trouble devouring any wildlife that dares tread too near.
 HP: 1800
 MP: 100
-Attack: 124
+Attack: 134
 Defence: 42
 Magical Attack: 86
 Magical Defence: 63
@@ -174,7 +174,7 @@ Agility: 40
 Luck: 40
 Experience: 78
 Gold: 90
-Loot: [["Skull", "13%"], ["Short Sword", "9%"]]
+Loot: [["Skull", "13%"], ["Short Sword", "9%"], ["Buckler", "9%"]]
 Findable in: ["DarkBeneath3", "The Dark Beneath", "DarkBeneath2", "The Abandoned Mine"]
 ---
 Id 14: Imp
@@ -222,7 +222,7 @@ Gold: 800
 Loot: [["Ancient Insignia", "2%"], ["Liquid Gold", "3%"]]
 ---
 Id 22: Sahagin
-Description: Warriors of the sea that can swim at lightning speeds to catch their prey. they are quite nomadic as they can quickly wipe out small ecosystems.
+Description: Warriors of the sea that can swim at lightning speeds to catch their prey. They are quite nomadic as they can quickly wipe out small ecosystems.
 HP: 8000
 MP: 400
 Attack: 210
@@ -276,7 +276,7 @@ Agility: 70
 Luck: 90
 Experience: 495
 Gold: 529
-Loot: [["Srevena", "9%"], ["Dispel Herb", "8%"]]
+Loot: [["Srevena", "4%"], ["Dispel Herb", "9%"]]
 Findable in: ["AncientOutpost", "Lunecry/Recluse", "Lunecry Recluse", "RecluseCliff", "RecluseCaveEntrance", "Zysargia'sRecluse1", "Zysargia'sRecluse2", "Zysargia'sRecluse3"]
 ---
 Id 27: Reaping Volwrath
@@ -326,7 +326,7 @@ Id 32: Green Slime
 Description: Slimes from dense forests, turned green from rolling around in the grass.
 HP: 1400
 MP: 20
-Attack: 60
+Attack: 70
 Defence: 35
 Magical Attack: 48
 Magical Defence: 26
@@ -366,24 +366,24 @@ Loot: [["Spirit Essence", "13%"]]
 Findable in: ["Tribute to the Bestower", "AncientLibraryR2"]
 ---
 Id 36: Volwrath
-Description: Born from the vilest depths of a soul’s hatred, Volwrath was ensnared in Bots to protect his boundless knowledge. He instead laid waste to his pages.
+Description: Born from the vilest depths of a soul’s hatred, these spirits are able to enter the souls of others and wreak havoc. Luxrin tried using one to protect the knowledge within Bots, but only caused more harm.
 HP: 1100
 MP: 250
-Attack: 36
-Defence: 18
-Magical Attack: 42
+Attack: 52
+Defence: 22
+Magical Attack: 39
 Magical Defence: 33
 Agility: 50
 Luck: 10
-Experience: 120
-Gold: 150
+Experience: 135
+Gold: 170
 Loot: [["Spirit Essence", "100%"]]
 ---
 Id 37: Purple Slime
 Description: A differently coloured blob of amorphous slime that gained sentience.
 HP: 300
 MP: 0
-Attack: 35
+Attack: 45
 Defence: 14
 Magical Attack: 24
 Magical Defence: 10
@@ -398,7 +398,7 @@ Id 40: Cave Bat
 Description: A variant of the common bat. They specifically hide in caves and are generally stronger than their generic cousins.
 HP: 330
 MP: 0
-Attack: 29
+Attack: 39
 Defence: 15
 Magical Attack: 20
 Magical Defence: 10
@@ -413,7 +413,7 @@ Id 41: Toxic Snake
 Description: A variant of the Large Snake, this version is incredibly venomous.
 HP: 1200
 MP: 0
-Attack: 62
+Attack: 72
 Defence: 36
 Magical Attack: 28
 Magical Defence: 27
@@ -428,7 +428,7 @@ Id 42: Pink Slime
 Description: Don't be fooled by its pink appearance. Many have lost hands when going to pet it.
 HP: 900
 MP: 12
-Attack: 47
+Attack: 57
 Defence: 20
 Magical Attack: 39
 Magical Defence: 19
@@ -443,9 +443,9 @@ Id 43: Thunder Spider
 Description: A spider that was probably struck by lightning.
 HP: 1200
 MP: 25
-Attack: 51
+Attack: 61
 Defence: 32
-Magical Attack: 49
+Magical Attack: 59
 Magical Defence: 42
 Agility: 65
 Luck: 50
@@ -469,8 +469,8 @@ Gold: 225
 Loot: [["Skull", "13%"], ["Long Sword", "8%"]]
 Findable in: ["DarkBeneath4", "DarkBeneath5", "The Burning Beneath", "The Rustling Beneath", "The Freezing Beneath", "DarkBeneath6", "Tunnels1", "Tunnels1Extended", "Tunnels1Ladder", "Tunnels2Bridge", "Tunnels2Dorms", "Tunnels3", "Tunnels4"]
 ---
-Id 45: Butter Slime
-Description: A blob of...butter?
+Id 45: Golden Sap
+Description: A blob of shining liquid gold, seemingly alive. Hunted by collectors and glory-seekers alike.
 HP: 2500
 MP: 200
 Attack: 125
@@ -481,14 +481,14 @@ Agility: 250
 Luck: 100
 Experience: 2500
 Gold: 3000
-Loot: [["Butter Knife", "50%"], ["Butter Knife Enhancer", "1%"], ["Butter", "1%"]]
+Loot: [["Chrysos Tear", "10%"], ["Liquid Gold", "5%"], ["Aurum Earring", "1%"]]
 Findable in: ["DarkBeneath7b", "DarkBeneath8a", "DarkBeneath7a"]
 ---
 Id 46: Rabid Rat
 Description: A rabid, feral rat. Always come in large groups.
 HP: 250
 MP: 0
-Attack: 28
+Attack: 33
 Defence: 16
 Magical Attack: 1
 Magical Defence: 2
@@ -503,9 +503,9 @@ Id 47: Wailing Wisp
 Description: This type of Wisp stemmed from a much more powerful soul compared to its lesser cousin.
 HP: 1100
 MP: 150
-Attack: 58
+Attack: 68
 Defence: 80
-Magical Attack: 62
+Magical Attack: 72
 Magical Defence: 25
 Agility: 30
 Luck: 46
@@ -546,7 +546,7 @@ Id 50: Mad Hornet
 Description: A hornet that grew to its size by sheer will and determination. This kind of hornet is inexplicably angry for seemingly no reason.
 HP: 500
 MP: 0
-Attack: 41
+Attack: 51
 Defence: 22
 Magical Attack: 14
 Magical Defence: 15
@@ -656,7 +656,7 @@ Agility: 15
 Luck: 86
 Experience: 317
 Gold: 353
-Loot: [["Winter's Heart", "7%"], ["Powder Snow", "8%"]]
+Loot: [["Winter's Heart", "8%"], ["Powder Snow", "13%"]]
 Findable in: ["The Freezing Beneath"]
 ---
 Id 61: Languished Skeleton
@@ -807,7 +807,7 @@ Loot: [["Bei Root", "14%"], ["Stalwort", "11%"]]
 Findable in: ["SagelyGrounds4", "Ascerothan Outskirts", "Lunecry Weald - North", "SagelyGrounds/Lunecry", "Lunecry Weald - West", "Lunecry Weald - East", "Lunecry/Recluse"]
 ---
 Id 72: Hornet Swarm
-Description: A group of hornets that decided to group up to harrass travellers instead of going solo.
+Description: Many hornets that decided to group up to harrass travellers instead of going solo.
 HP: 850
 MP: 0
 Attack: 75
@@ -819,10 +819,10 @@ Luck: 80
 Experience: 203
 Gold: 218
 Loot: [["Hornet Venom", "25%"], ["Insect Stinger", "17%"]]
-Findable in: ["Ifradian Outskirts - South", "Ifradian Outskirts - North", "Anvil's Cutting Table", "Anvil's Throat", "SagelyGrounds4", "Lunecry Weald - North", "SagelyGrounds/Lunecry", "Lunecry Weald - West", "Lunecry Weald - East"]
+Findable in: ["Ifradian Outskirts - South", "Anvil's Cutting Table", "Anvil's Throat", "SagelyGrounds4", "Lunecry Weald - North", "SagelyGrounds/Lunecry", "Lunecry Weald - West", "Lunecry Weald - East"]
 ---
 Id 73: Mad Hornet Swarm
-Description: A group of \fimad\fr hornets that decided to group up to harrass travellers instead of going solo.
+Description: Many \fimad\fr hornets that decided to group up to harrass travellers instead of going solo.
 HP: 2000
 MP: 0
 Attack: 205
@@ -877,7 +877,7 @@ Agility: 105
 Luck: 100
 Experience: 620
 Gold: 687
-Loot: [["Heavy Feather", "8%"], ["Fallen Star", "7%"]]
+Loot: [["Heavy Feather", "9%"], ["Fallen Star", "8%"]]
 Findable in: ["The Dry Beneath"]
 ---
 Id 78: Maelstrom Cerberus
@@ -906,7 +906,7 @@ Agility: 165
 Luck: 115
 Experience: 623
 Gold: 690
-Loot: [["Oil of Ill-Intent", "7%"], ["Sage's Water", "8%"]]
+Loot: [["Oil of Ill-Intent", "8%"], ["Sage's Water", "10%"]]
 Findable in: ["The Vile Beneath"]
 ---
 Id 80: Benevolent Manticore
@@ -935,7 +935,7 @@ Agility: 150
 Luck: 145
 Experience: 509
 Gold: 564
-Loot: [["Lustred Sundial", "7%"], ["Feather of Renewal", "6%"]]
+Loot: [["Lustred Sundial", "8%"], ["Feather of Renewal", "6%"]]
 Findable in: ["The Shining Beneath"]
 ---
 Id 82: Warden of Skies
@@ -968,7 +968,7 @@ Gold: 10000
 Loot: [["Tears of Cedarus", "100%"]]
 ---
 Id 85: Abhorent Mimic
-Description: EVEN trickier buggers et cetera, et cetera. They allegedly smell quite bad, so the fact that you didn't catch it first is beyond me.
+Description: These mimics have been known to copy the appearance of nearly anything their size, however chests seem to be the most enticing to their favourite prey.
 HP: 11000
 MP: 400
 Attack: 264
@@ -982,7 +982,7 @@ Gold: 2400
 Loot: [["Ancient Insignia", "3%"], ["Liquid Gold", "7%"]]
 ---
 Id 86: Black Pus
-Description: \}A semi-sentient ooze composed of necrotic sludge, often found festering in battlefields or grave sites. Black Pus feeds on rot and suffering, its regenerative properties allowing it to reconstitute from nearly any injury. Though slow and formless, it poses a serious threat if left unchecked.
+Description: A semi-sentient ooze of necrotic sludge, often found festering in battlefields or grave sites. Its regenerative properties allow it to reconstitute from nearly any injury.
 HP: 2000
 MP: 0
 Attack: 140
@@ -997,7 +997,7 @@ Loot: [["Slimedrop", "33%"], ["Abbysal Fluid", "7%"]]
 Findable in: ["BlackPusDen"]
 ---
 Id 87: Sickening Ooze
-Description: \}An advanced mutation of Black Pus, the Sickening Ooze radiates a miasma of decay. Its body secretes volatile enzymes that break down flesh and bone alike, accelerating rot and disease in nearby creatures. Direct contact often results in a painful, lasting contamination.
+Description: An advanced mutation of black pus, its body secretes volatile enzymes that break down flesh and bone alike; direct contact often results in a painful, lasting contamination.
 HP: 4500
 MP: 0
 Attack: 195
@@ -1012,7 +1012,7 @@ Loot: [["Slimedrop", "50%"], ["Abbysal Fluid", "8%"]]
 Findable in: ["BlackPusDen"]
 ---
 Id 88: Stygian Ichor
-Description: A vile culmination of the ooze strain, the thing pulses with necrotic energy and an unnatural will to persist. Standard weapons often prove useless against its ever-mending form.
+Description: A vile culmination of black pus, the thing pulses with virulent forces. Standard weapons often prove useless against its ever-mending form.
 HP: 7000
 MP: 0
 Attack: 260
@@ -1023,11 +1023,11 @@ Agility: 210
 Luck: 150
 Experience: 1460
 Gold: 1611
-Loot: [["Dark Ooze Bodygear", "6%"], ["Abbysal Fluid", "13%"], ["Soul Vigour Vial", "5%"]]
+Loot: [["Dark Ooze Bodygear", "6%"], ["Abbysal Fluid", "13%"], ["Soul Vigour Vial", "4%"]]
 Findable in: ["BlackPusDen"]
 ---
 Id 89: Stallion of War
-Description: Armoured in scorched steel and shrouded in smoke, the Stallion of War gallops through battlefields unseen, a manifestation of unending conflict.
+Description: Armoured in scorched steel and shrouded in smoke, this cruel beast is a manifestation of pure conflict.
 HP: 6000
 MP: 800
 Attack: 156
@@ -1038,7 +1038,7 @@ Agility: 165
 Luck: 115
 Experience: 623
 Gold: 690
-Loot: [["Hypersteel Halberd", "7%"], ["Sage's Water", "8%"]]
+Loot: [["Flamewrought Cleaver", "7%"], ["Sage's Water", "10%"]]
 ---
 Id 90: Stallion of Famine
 HP: 6000
@@ -1051,7 +1051,7 @@ Agility: 165
 Luck: 115
 Experience: 623
 Gold: 690
-Loot: [["Ghostfruit", "7%"], ["Sage's Water", "8%"]]
+Loot: [["Shard of Marrarock", "7%"], ["Sage's Water", "10%"]]
 ---
 Id 91: Stallion of Death
 Description: Encased in hoarfrost and wreathed in mist, this stallion is a spectral herald of the cold beyond life. Its approach brings an unnatural chill that seeps into bone and soul alike.
@@ -1065,7 +1065,7 @@ Agility: 165
 Luck: 115
 Experience: 623
 Gold: 690
-Loot: [["Scythe of Hoarfrost", "7%"], ["Sage's Water", "8%"]]
+Loot: [["Scythe of Hoarfrost", "7%"], ["Sage's Water", "10%"]]
 ---
 Id 92: Throttleroot
 Description: When in such a nutritionally rich environment, it is only natural that even hemiparasitic plants can grow beyond reasonable expectations.
@@ -1101,15 +1101,30 @@ Id 99: Orange Slime
 Description: Sun-heated slimes that are only really found on Terra Deorum. Be wary providing them with moisture, their liquid bodies relish in the rare chance to  reconstitute.
 HP: 1750
 MP: 40
-Attack: 90
+Attack: 95
 Defence: 50
-Magical Attack: 55
+Magical Attack: 65
 Magical Defence: 40
 Agility: 100
 Luck: 70
 Experience: 189
 Gold: 217
 Loot: [["Slimedrop", "20%"], ["Slimedrop", "10%"]]
+---
+Id 100: Wolf
+Description: A typical wild wolf, acting outside of a pack.
+HP: 220
+MP: 0
+Attack: 41
+Defence: 16
+Magical Attack: 2
+Magical Defence: 6
+Agility: 28
+Luck: 8
+Experience: 21
+Gold: 33
+Loot: [["Fur", "17%"]]
+Findable in: ["Photrin's Forest"]
 ---
 Id 104: Mossy Bouldergeist
 Description: A Bouldergeist estranged from its usual cousins, appearing only deep into Lunecry. The moss on its surface is said to have mild healing properties.
@@ -1189,8 +1204,8 @@ Id 109: Bouldergeist
 Description: A loathesome individual once suggested they should be dubbed "Punk Rockers". They were rightfully banished forthwith from the scientific community.
 HP: 3000
 MP: 100
-Attack: 110
-Defence: 250
+Attack: 120
+Defence: 240
 Magical Attack: 60
 Magical Defence: 65
 Agility: 8
@@ -1204,7 +1219,7 @@ Id 110: Jagged Bouldergeist
 Description: A Bouldergeist that wields its sharper edges with thoughtless aggression.
 HP: 2000
 MP: 150
-Attack: 130
+Attack: 140
 Defence: 200
 Magical Attack: 110
 Magical Defence: 45
@@ -1245,34 +1260,34 @@ Gold: 902
 Loot: [["Seaweed", "17%"]]
 Findable in: ["The Thunderous Beneath"]
 ---
-Id 113: Butter Golem
-Description: A bigger blob of...butter?
+Id 113: Gilded Golem
+Description: A lumbering glob of golden slime, able to crush boulders under its weight. Despite that, it still boasts incredible speeds.
 HP: 6000
 MP: 250
 Attack: 200
 Defence: 260
 Magical Attack: 180
-Magical Defence: 260
+Magical Defence: 275
 Agility: 300
 Luck: 150
 Experience: 5500
 Gold: 7500
-Loot: [["Butter Knife", "50%"], ["Butter Knife Enhancer", "1%"], ["Butter", "1%"]]
+Loot: [["Chrysos Tear", "20%"], ["Touch of Midas", "1%"], ["Aurum Earring", "1%"]]
 Findable in: ["DarkBeneath8a", "DarkBeneath9", "BlackPusDen"]
 ---
-Id 114: Butter Manifestation
-Description: A testament to butter's true ideals.
+Id 114: Aureate Manifestation
+Description: This shambling mass of molten gold is still capable of moving at blinding speeds. It's believed that these creatures were the first golden slimes, but their true origins are utterly unknown.
 HP: 10000
-MP: 400
-Attack: 250
+MP: 500
+Attack: 268
 Defence: 400
-Magical Attack: 200
-Magical Defence: 400
+Magical Attack: 250
+Magical Defence: 430
 Agility: 600
 Luck: 200
 Experience: 20000
 Gold: 25000
-Loot: [["Butter Knife", "100%"], ["Butter Knife Enhancer", "3%"], ["Butter", "3%"]]
+Loot: [["Chrysos Tear", "50%"], ["Touch of Midas", "2%"], ["Aurum Earring", "3%"]]
 Findable in: ["????????"]
 ---
 Id 115: Void Leviathan
@@ -1387,18 +1402,18 @@ Gold: 9000
 Loot: [["Rialite", "100%"], ["Omnium", "100%"], ["Raxorium Ore", "33%"]]
 ---
 Id 123: Tempest Titan
-Description: This manifestation of Storm can attack at surprising speed, creating shockwaves that sound remarkably like a crack of thunder.
+Description: This manifestation of Storm can attack at surprising speed, creating shockwaves that sound undoubtedly like a crack of thunder.
 HP: 8300
 MP: 250
 Attack: 260
 Defence: 150
 Magical Attack: 125
 Magical Defence: 75
-Agility: 85
+Agility: 385
 Luck: 100
 Experience: 850
 Gold: 935
-Loot: [["Thunder Rod", "9%"], ["Thundrite", "7%"]]
+Loot: [["Inclement Fury", "5%"], ["Thundrite", "8%"]]
 Findable in: ["The Thunderous Beneath"]
 ---
 Id 124: Abyssal Coraljaws
